@@ -2,7 +2,7 @@ Ready to enable your app?
 
 KnetikCloud is THE engine that provides a complete backend-as-a-service for your games and apps.
 
-Start using our REST APIs immediately by using your dedicated API URL
+Start using our REST APIs immediately by quickly [setting up your own application](https://github.com/knetikcloud/knetikcloud/wiki/Creating-an-Application).
 
 `https://[YOUR_DOMAIN].sandbox.knetikcloud.com`
 
