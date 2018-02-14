@@ -1,0 +1,141 @@
+![alt text](http://knetikcloud.com/wp-content/uploads/2017/06/logo.png "Logo Title Text 1")
+
+* [Home](https://github.com/knetikcloud/knetikcloud/wiki)
+* Getting started
+  * Creating an application(https://github.com/knetikcloud/knetikcloud/wiki/Creating-an-Application)
+  * Using the Admin Panel]
+* Beginner Setup
+  * Tools
+  * Authentication
+  * Additional Properties
+  * Templates
+<details>
+<summary>Services</summary>
+<ul>
+<li>Activities</li>
+<li>AWS S3</li>
+<li>Authentication</li>
+<ul>
+<li>Clients</li>
+<li>Permissions</li>
+<li>Roles</li>
+<li>Tokens</li>
+</ul>
+<li>Campaigns</li>
+<ul>
+<li>Challenges</li>
+<li>Rewards</li>
+</ul>
+<li>Categories</li>
+<li>Chat</li>
+<li>Configs</li>
+<li>Content</li>
+<ul>
+<li>Articles</li>
+<li>Comments</li>
+<li>Polls</li>
+</ul>
+<li>Currencies</li>
+<li>Devices</li>
+<li>Dispositions</li>
+<li>Fulfillment</li>
+<li>Gamification</li>
+<ul>
+<li>Achievements</li>
+<li>Leaderboards</li>
+<li>Leveling</li>
+<li>Metrics</li>
+<li>Trivia</li>
+</ul>
+<li>Invoices</li>
+<li>Locations</li>
+<li>Logs</li>
+<li>Media</li>
+<ul>
+<li>Artists</li>
+<li>Moderation</li>
+<li>Videos</li>
+</ul>
+<li>Messaging</li>
+<ul>
+<li>Topics</li>
+</ul>
+<li>Notifications</li>
+<li>Objects</li>
+<li>Payments</li>
+<ul>
+<li>Apple</li>
+<li>FattMerchant</li>
+<li>Google</li>
+<li>Optimal</li>
+<li>PayPal Classic</li>
+<li>Stripe</li>
+<li>Transactions</li>
+<li>Wallets</li>
+<li>Xsolla</li>
+</ul>
+<li>Reporting</li>
+<ul>
+<li>Challenges</li>
+<li>Orders</li>
+<li>Revenue</li>
+<li>Subscriptions</li>
+<li>Usage</li>
+<li>Users</li>
+</ul>
+<li>Rule Engine</li>
+<ul>
+<li>Actions</li>
+<li>Categories</li>
+<li>Events</li>
+<li>Expressions</li>
+<li>Globals</li>
+<li>Rules</li>
+<li>Triggers</li>
+<li>Variables</li>
+</ul>
+<li>Search</li>
+<li>Social</li>
+<ul>
+<li>Facebook</li>
+<li>Google</li>
+</ul>
+<li>Store</li>
+<ul>
+<li>Bundles</li>
+<li>Coupons</li>
+<li>Sales</li>
+<li>Shipping</li>
+<li>Shopping Carts</li>
+<li>Subscriptions</li>
+<li>Vendors</li>
+</ul>
+<li>Templates</li>
+<ul>
+<li>Properties</li>
+</ul>
+<li><a href="">Users</a></li>
+<ul>
+<li>Addresses</li>
+<li>Friendships</li>
+<li>Groups</li>
+<li>Inventory</li>
+<li>Relationships</li>
+<li>Subscriptions</li>
+</ul>
+<li>Utility</li>
+<ul>
+<li>Batch</li>
+<li>Health</li>
+<li>Maintenance</li>
+<li>Security</li>
+</ul>
+</ul>
+</details>
+<details>
+<summary>Recipes</summary>
+<ul>
+<li>Creating a store</li>
+<li>Setting up a game</li>
+<li>Setting up payment plans</li>
+<ul>
