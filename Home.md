@@ -30,8 +30,11 @@ The following example requests a list of countries by calling one of the public 
 
 Curl
 
-`curl -X GET --header 'Accept: application/json' 'http://sandbox.knetikcloud.com/location/countries' Request URL
-http://sandbox.knetikcloud.com/location/countries` 
+`curl -X GET --header 'Accept: application/json' 'http://sandbox.knetikcloud.com/location/countries' 
+
+Request URL
+
+`http://sandbox.knetikcloud.com/location/countries` 
 
 Request Headers
 
