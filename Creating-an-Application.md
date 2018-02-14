@@ -9,7 +9,9 @@ The first step is to create your own, unique organization.  For this example, I'
 
 ![creating red widget](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create1.png)
 
-It is important you enter a valid email address here, you will need to validate this address.  Also, don't forget your password!    
+ * It is important you enter a valid email address here, you will need to validate this address.  
+ * Your organization name will be part of your subdomain.  Try to pick something URL friendly!
+ * Also, don't forget your password, you'll need to log in again soon!    
 
 
 ## Step 2 : Acknowledge your email!
@@ -25,7 +27,7 @@ Click "Get Started", you will be prompted to log in with your email and password
 
 ![Email confirmed and logged in](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create3.png)
 
-Okay, you've acknowledged your email and are logged in.  Great!  Now let's build an application.  For this example, I will call my application "Widget One".
+Okay, you've acknowledged your email and are logged in.  Great!  Now let's build an application.  For this example, I will call my application "Widget One".  As with your organization, the app name will be part of the subdomain.
 
 ![creating an application](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create4.png)
 
