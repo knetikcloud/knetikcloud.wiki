@@ -16,7 +16,7 @@ The first step is to create your own, unique organization.  For this example, I'
 
 ## Step 2 : Acknowledge your email!
 
-Head over to your email and click the link sent there.  It should be near instant but give it a few minutes if it's not already there.  Once you do so, you'll be taken to the following image.
+Head over to your email and click the link sent there.  It should be near instant but give it a few minutes if it's not already there.  Once you do so, you'll be taken to the following screen.
 
 ![email confirmed](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create2.png)
 
