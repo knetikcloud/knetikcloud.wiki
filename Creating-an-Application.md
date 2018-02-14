@@ -1,4 +1,4 @@
-To begin using KnetikCloud, we need to spin up a subdomain just for you.  The process is easy and quick!  Head over to [https://apps.sandbox.knetikcloud.com](https://apps.sandbox.knetikcloud.com) to begin.  
+To begin using KnetikCloud, we need to spin up a subdomain just for you.  The process is easy and quick!  Head over to [https://apps.sandbox.knetikcloud.com](https://apps.sandbox.knetikcloud.com){:target="_blank"} to begin.  
 
 You can leave this page open for a quick walkthrough of the setup pages.
 
