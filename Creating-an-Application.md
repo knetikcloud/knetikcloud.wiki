@@ -2,6 +2,7 @@ To begin using KnetikCloud, we need to spin up a subdomain just for you.  The pr
 
 You can leave this page open as well for a walkthrough of the setup procedure.
 
+
 ## Step 1 : Creating an Organization
 
 The first step is to create your own, unique organization.  For this example, I'm going to create my own organization, Red Widget.
@@ -10,6 +11,7 @@ The first step is to create your own, unique organization.  For this example, I'
 
 It is important you enter a valid email address here, you will need to validate this address.  Also, don't forget your password!    
 
+
 ## Step 2 : Acknowledge your email!
 
 Head over to your email and click the link sent there.  It should be near instant but give it a few minutes if it's not already there.  Once you do so, you'll be taken to the following image.
@@ -17,6 +19,7 @@ Head over to your email and click the link sent there.  It should be near instan
 ![email confirmed](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create2.png)
 
 Click "Get Started", you will be prompted to log in with your email and password.
+
 
 ## Step 3 : Creating an Application
 
