@@ -6,7 +6,7 @@ You can leave this page open as well for a walkthrough of the setup procedure.
 
 The first step is to create your own, unique organization.  For this example, I'm going to create my own organization, Red Widget.
 
-(insert image 1)
+![creating red widget](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create1.png)
 
 It is important you enter a valid email address here, you will need to validate this address.  Also, don't forget your password!    
 
@@ -14,28 +14,28 @@ It is important you enter a valid email address here, you will need to validate 
 
 Head over to your email and click the link sent there.  It should be near instant but give it a few minutes if it's not already there.  Once you do so, you'll be taken to the following image.
 
-(insert image 2)
+![email confirmed](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create2.png)
 
 Click "Get Started", you will be prompted to log in with your email and password.
 
 ### Step 3 : Creating an Application
 
-(insert image 3)
+![Email confirmed and logged in](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create3.png)
 
 Okay, you've acknowledged your email and are logged in.  Great!  Now let's build an application.  For this example, I will call my application "Widget One".
 
-(insert image 4)
+![creating an application](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create4.png)
 
 Click "Add" when you've picked your app name.  
 
-(insert image 5)
+![processing application](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create5.png)
 
-This takes a while to process, anywhere from 5-15 minutes.  Be patient!
+This takes a while to process, anywhere from 5-15 minutes.  Be patient!  The longest step is normally "Pinging the DNS" so don't be alarmed if it waits on this last step for a while.
 
-(insert image 6)
+![completed application](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create6.png)
 
 The app is completed!  Check your email for your app credentials.  The username will always be "admin", but your password is unique.  Keep it secret; keep it safe.
 
 Once you've made some API requests, you can come back to this page to see past usage.  The following example is after just a few API calls to "Widget One".
 
-(insert image 7)
+![charted application data](https://github.com/knetikcloud/knetikcloud/blob/master/images/creating-an-application/create7.png)
