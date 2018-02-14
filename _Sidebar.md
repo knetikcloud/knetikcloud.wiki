@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/knetikcloud/knetikcloud/wiki)
 * Getting started
-  * Creating an application(https://github.com/knetikcloud/knetikcloud/wiki/Creating-an-Application)
+  * [Creating an application](https://github.com/knetikcloud/knetikcloud/wiki/Creating-an-Application)
   * Using the Admin Panel]
 * Beginner Setup
   * Tools
