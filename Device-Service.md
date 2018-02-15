@@ -54,7 +54,7 @@ Fill out the information relevant to your device.  The only thing required is an
 
 Head back to the main list to see your new device.
 
-![Device List](insert image 3)
+![Device List](https://github.com/knetikcloud/knetikcloud/blob/master/images/device-service/ds3.png)
 
 From the admin panel you will be able to edit and delete your devices as well.
 
