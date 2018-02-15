@@ -1,5 +1,3 @@
-# OAUTH 2
-
 ## Generating a OAUTH 2 token
 
 Most KnetikCloud endpoints require authentication to protect sensitive information. The API specification documents the permissions needed to access each endpoint in the Required Permissions section of the later.
