@@ -2,6 +2,8 @@
 [base_url]: https://sandbox.knetikcloud.com
 [base_uri]: https://sandbox.knetikcloud.com/devices
 [swagger_api]: https://sandbox.knetikcloud.com/api.html?ref=Devices
+[crud_guide]: https://github.com/knetikcloud/knetikcloud/wiki/CRUD
+[user_service]: https://github.com/knetikcloud/knetikcloud/wiki/User-Service
 [additional_properties]: https://github.com/stoutfiles/testwiki/wiki/Additional-Properties
 [templates]: https://github.com/stoutfiles/testwiki/wiki/Templates
 
@@ -24,52 +26,41 @@ The Device Service keeps track of devices (phones, PCs, TVs, thermostats, etc), 
   * [Device Breakdown](#device_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating a device](#creating_a_device)
-  * [Managing device users](#password_reset)
+  * [Managing device users](#managing_deice_users)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
 ### <a name="device_breakdown"></a>Device Breakdown
 
-What constitutes a device?  Any physical object that can be uniquely ID'd can be considered a device in our system.  The best use case, in our opinion, is an object under the umbrella of IoT(Internet of Things).  The device model and endpoint for device creation can be described [here](https://sandbox.knetikcloud.com/api.html?ref=Devices/createDevice).  Many fields are optional 
+What constitutes a device?  Any physical object that can be uniquely ID'd can be considered a device in our system.  The best use case, in our opinion, is an object under the umbrella of IoT(Internet of Things).  The device model and endpoint for device creation can be described [here](https://sandbox.knetikcloud.com/api.html?ref=Devices/createDevice).  Many fields are optional so you have the freedom to define what a device is to you. 
 
-You can also perform device management in the Admin Panel under IoT > Devices.
+You can also perform device management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under IoT > Devices.
 
 ## <a name="basic_examples"></a>Basic Examples
 
-### <a name="creating_a_user"></a>Creating a device
+### <a name="creating_a_user"></a>Creating a Device
 
-orem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et augue sed est pellentesque fringilla quis eu est. Pellentesque et velit et velit ultricies viverra. Nulla egestas viverra aliquet. Etiam non ex risus. Phasellus ultrices felis tortor, sed dictum risus consectetur a. Nulla facilisi. Nunc commodo dolor non ligula venenatis pretium non ut dui. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sapien ipsum, hendrerit et laoreet eget, pharetra non nisi. Ut vel ante ornare, molestie est sit amet, pellentesque nunc.
+Let's first create a device in the Admin Panel.  Select IoT > Devices.
 
-Maecenas ac mattis libero, ac tempus risus. Fusce dolor urna, tempor vehicula blandit placerat, placerat vitae justo. Maecenas condimentum tincidunt leo et sagittis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque luctus turpis quis orci condimentum, et egestas erat suscipit. Etiam at feugiat libero, eu commodo ante. Mauris vitae arcu imperdiet justo faucibus viverra. Donec consequat convallis massa quis lobortis. Donec porttitor dolor id suscipit rutrum. Sed interdum tristique urna eu varius. Integer et ultrices mi. Maecenas tempus mi ultricies augue porttitor placerat. Vestibulum a libero et mi rhoncus bibendum at aliquam lacus.
+![](insert image 1)
 
-In gravida augue lectus, ac condimentum felis sollicitudin vitae. Sed dolor augue, euismod sit amet hendrerit maximus, sagittis sed quam. Sed suscipit urna eget mauris tristique, ut rhoncus sapien fringilla. Sed tristique ut lacus non consectetur. Mauris nulla lectus, porta sed convallis et, luctus vel sapien. Maecenas aliquam elementum leo, et feugiat massa. Donec non elit vel magna vehicula convallis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Fusce et velit sed ante commodo iaculis eget non dui. Cras consequat vestibulum mollis. Donec egestas urna vitae egestas mollis. Aliquam vel quam id sapien rutrum placerat. Nunc at auctor dolor, eu volutpat lorem.
+Fill out the information relevant to your device.  The only thing required is an ID, everything else is optional.  For this example we'll also include a display name, make, and model.
 
-Vivamus tempus sem non lectus vulputate, et pellentesque enim bibendum. Etiam aliquet, libero sed molestie cursus, dui magna porta dui, consectetur mollis nisl elit nec velit. Suspendisse facilisis sem pharetra felis convallis gravida. Donec sit amet purus non dolor placerat blandit. Sed id elementum lacus. Etiam eu dolor nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi fermentum cursus tristique. Nullam rutrum felis lacinia, ornare velit eget, rhoncus justo.
+![](insert image 2)
 
-Duis hendrerit id risus quis accumsan. Etiam ornare diam metus, a blandit ligula lobortis at. Praesent molestie diam ac dui dictum gravida. Morbi fringilla eros sit amet augue molestie lacinia. Phasellus metus nibh, iaculis sit amet bibendum a, gravida vitae arcu. Mauris gravida orci erat, vel convallis est blandit et. Mauris eget erat mollis, pulvinar velit eu, consequat leo. Integer laoreet id urna et porttitor. Ut accumsan mattis nunc et mattis. Etiam eleifend metus eget cursus tincidunt.
+Head back to the main list to see your new device.
 
-### <a name="password_reset"></a>Password Reset
+![](insert image 3)
 
-orem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et augue sed est pellentesque fringilla quis eu est. Pellentesque et velit et velit ultricies viverra. Nulla egestas viverra aliquet. Etiam non ex risus. Phasellus ultrices felis tortor, sed dictum risus consectetur a. Nulla facilisi. Nunc commodo dolor non ligula venenatis pretium non ut dui. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sapien ipsum, hendrerit et laoreet eget, pharetra non nisi. Ut vel ante ornare, molestie est sit amet, pellentesque nunc.
+From the admin panel you will be able to edit and delete your devices as well.
 
-Maecenas ac mattis libero, ac tempus risus. Fusce dolor urna, tempor vehicula blandit placerat, placerat vitae justo. Maecenas condimentum tincidunt leo et sagittis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque luctus turpis quis orci condimentum, et egestas erat suscipit. Etiam at feugiat libero, eu commodo ante. Mauris vitae arcu imperdiet justo faucibus viverra. Donec consequat convallis massa quis lobortis. Donec porttitor dolor id suscipit rutrum. Sed interdum tristique urna eu varius. Integer et ultrices mi. Maecenas tempus mi ultricies augue porttitor placerat. Vestibulum a libero et mi rhoncus bibendum at aliquam lacus.
+Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Devices).
 
-In gravida augue lectus, ac condimentum felis sollicitudin vitae. Sed dolor augue, euismod sit amet hendrerit maximus, sagittis sed quam. Sed suscipit urna eget mauris tristique, ut rhoncus sapien fringilla. Sed tristique ut lacus non consectetur. Mauris nulla lectus, porta sed convallis et, luctus vel sapien. Maecenas aliquam elementum leo, et feugiat massa. Donec non elit vel magna vehicula convallis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Fusce et velit sed ante commodo iaculis eget non dui. Cras consequat vestibulum mollis. Donec egestas urna vitae egestas mollis. Aliquam vel quam id sapien rutrum placerat. Nunc at auctor dolor, eu volutpat lorem.
+### <a name="managing_device_users"></a>Managing Device Users
 
-Vivamus tempus sem non lectus vulputate, et pellentesque enim bibendum. Etiam aliquet, libero sed molestie cursus, dui magna porta dui, consectetur mollis nisl elit nec velit. Suspendisse facilisis sem pharetra felis convallis gravida. Donec sit amet purus non dolor placerat blandit. Sed id elementum lacus. Etiam eu dolor nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi fermentum cursus tristique. Nullam rutrum felis lacinia, ornare velit eget, rhoncus justo.
+We will now add a user to our device.  For assistance in creating a user, please reference the [user service](user_service) guide.  
 
-Duis hendrerit id risus quis accumsan. Etiam ornare diam metus, a blandit ligula lobortis at. Praesent molestie diam ac dui dictum gravida. Morbi fringilla eros sit amet augue molestie lacinia. Phasellus metus nibh, iaculis sit amet bibendum a, gravida vitae arcu. Mauris gravida orci erat, vel convallis est blandit et. Mauris eget erat mollis, pulvinar velit eu, consequat leo. Integer laoreet id urna et porttitor. Ut accumsan mattis nunc et mattis. Etiam eleifend metus eget cursus tincidunt.
+[THIS SECTION WAITING ON AN ADMIN FIX]
 
-## <a name="advanced_examples"></a>Advanced Examples
 
-### <a name="user_messages"></a>User Messages
 
-orem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et augue sed est pellentesque fringilla quis eu est. Pellentesque et velit et velit ultricies viverra. Nulla egestas viverra aliquet. Etiam non ex risus. Phasellus ultrices felis tortor, sed dictum risus consectetur a. Nulla facilisi. Nunc commodo dolor non ligula venenatis pretium non ut dui. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sapien ipsum, hendrerit et laoreet eget, pharetra non nisi. Ut vel ante ornare, molestie est sit amet, pellentesque nunc.
-
-Maecenas ac mattis libero, ac tempus risus. Fusce dolor urna, tempor vehicula blandit placerat, placerat vitae justo. Maecenas condimentum tincidunt leo et sagittis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque luctus turpis quis orci condimentum, et egestas erat suscipit. Etiam at feugiat libero, eu commodo ante. Mauris vitae arcu imperdiet justo faucibus viverra. Donec consequat convallis massa quis lobortis. Donec porttitor dolor id suscipit rutrum. Sed interdum tristique urna eu varius. Integer et ultrices mi. Maecenas tempus mi ultricies augue porttitor placerat. Vestibulum a libero et mi rhoncus bibendum at aliquam lacus.
-
-In gravida augue lectus, ac condimentum felis sollicitudin vitae. Sed dolor augue, euismod sit amet hendrerit maximus, sagittis sed quam. Sed suscipit urna eget mauris tristique, ut rhoncus sapien fringilla. Sed tristique ut lacus non consectetur. Mauris nulla lectus, porta sed convallis et, luctus vel sapien. Maecenas aliquam elementum leo, et feugiat massa. Donec non elit vel magna vehicula convallis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Fusce et velit sed ante commodo iaculis eget non dui. Cras consequat vestibulum mollis. Donec egestas urna vitae egestas mollis. Aliquam vel quam id sapien rutrum placerat. Nunc at auctor dolor, eu volutpat lorem.
-
-Vivamus tempus sem non lectus vulputate, et pellentesque enim bibendum. Etiam aliquet, libero sed molestie cursus, dui magna porta dui, consectetur mollis nisl elit nec velit. Suspendisse facilisis sem pharetra felis convallis gravida. Donec sit amet purus non dolor placerat blandit. Sed id elementum lacus. Etiam eu dolor nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi fermentum cursus tristique. Nullam rutrum felis lacinia, ornare velit eget, rhoncus justo.
-
-Duis hendrerit id risus quis accumsan. Etiam ornare diam metus, a blandit ligula lobortis at. Praesent molestie diam ac dui dictum gravida. Morbi fringilla eros sit amet augue molestie lacinia. Phasellus metus nibh, iaculis sit amet bibendum a, gravida vitae arcu. Mauris gravida orci erat, vel convallis est blandit et. Mauris eget erat mollis, pulvinar velit eu, consequat leo. Integer laoreet id urna et porttitor. Ut accumsan mattis nunc et mattis. Etiam eleifend metus eget cursus tincidunt.
