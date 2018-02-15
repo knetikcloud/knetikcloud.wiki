@@ -26,3 +26,7 @@ If you are using maven for a Java or Android project, you can add our repository
 You can also generate your own SDKs and customize them by using the [Swagger JSON specification document](https://sandbox.knetikcloud.com/swagger-doc) and the [Swagger CodeGen](https://github.com/swagger-api/swagger-codegen) project.
 
 You can troubleshoot API calls and results by consulting our [error code page](https://sandbox.knetikcloud.com/errors.html).
+
+## Further Learning
+
+If you're following this guide as a new user and want to go through it step-by-step, head over to the [Authentication](https://github.com/knetikcloud/knetikcloud/wiki/Authentication) page for a walkthrough of different authentication methods.
