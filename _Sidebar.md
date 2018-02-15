@@ -6,7 +6,7 @@
   * [Using the Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-Admin-Panel)
 * Beginner Setup
   * [Tools](https://github.com/knetikcloud/knetikcloud/wiki/Tools)
-  * Authentication
+  * [Authentication](https://github.com/knetikcloud/knetikcloud/wiki/Authentication)
   * Additional Properties
   * Templates
 <details>
