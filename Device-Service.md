@@ -52,7 +52,7 @@ Let's first create a device in the Admin Panel.  Select IoT > Devices.
 
 Fill out the information relevant to your device.  The only thing required is an ID, everything else is optional.  For this example we'll also include a display name, make, and model.
 
-![Device Form](https://github.com/knetikcloud/knetikcloud/blob/master/images/device-service/ds2.png)
+![Device Form](https://github.com/knetikcloud/knetikcloud/blob/master/images/device-service/ds2-1.png)
 
 Head back to the main list to see your new device.
 
