@@ -38,7 +38,7 @@ Scroll down to the bottom right corner and click "Save and Close".  We will then
 
 Just that easy!  
 
-### Further Learning
+## Further Learning
 
 Start experimenting!  You can also check out the Services section in the sidebar, each service's documentation will have a relevant admin section.  Some sections are going to be trickier than others, but we will walk you through it if you let us.
 
