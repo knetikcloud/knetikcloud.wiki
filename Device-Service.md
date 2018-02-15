@@ -10,7 +10,6 @@
 The Device Service keeps track of devices (phones, PCs, TVs, thermostats, etc), and optionally, the users tied to those devices.  
 
 <blockquote>
-
 **URI:** /devices
 
 **Service Endpoints/Models:** [Swagger API][swagger_api]
@@ -18,7 +17,6 @@ The Device Service keeps track of devices (phones, PCs, TVs, thermostats, etc), 
 **Supported Features:** [Additional Properties][additional_properties], [Templates][templates]
 
 **Prerequisites:** None
-
 </blockquote>
 
 ## Table of Contents 
