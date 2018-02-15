@@ -2,7 +2,7 @@
 We strongly recommend using [Postman](https://www.getpostman.com/) to test your REST calls directly. Postman allows for a direct import of Swagger JSON specifications and will create all the collections on your behalf, ready to use. You can get sample data from Swagger UI to copy/paste in the body of the Postman request.
 
 ## SDKs
-KnetikCloud provides [a number of REST wrappers](https://github.com/knetikmedia) to use with your favorite language and library. The SDKs conveniently provide all the request and response objects (resources) used by the various endpoints.
+KnetikCloud provides [a number of REST wrappers](https://github.com/knetikcloud) to use with your favorite language and library. The SDKs conveniently provide all the request and response objects (resources) used by the various endpoints.
 
 If you are using maven for a Java or Android project, you can add our repository and include the appropriate sdk as a dependancy. Add the following to your pom:
 
