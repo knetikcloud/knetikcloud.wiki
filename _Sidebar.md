@@ -36,7 +36,7 @@
 <li>Polls</li>
 </ul>
 <li>Currencies</li>
-<li>Devices</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
 <li>Dispositions</li>
 <li>Fulfillment</li>
 <li>Gamification</li>
