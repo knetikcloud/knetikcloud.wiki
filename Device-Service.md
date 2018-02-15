@@ -36,7 +36,9 @@ The Device Service keeps track of devices (phones, PCs, TVs, thermostats, etc), 
 
 ### <a name="device_breakdown"></a>Device Breakdown
 
-What constitutes a device?  Any physical object that can be uniquely ID'd can be considered a device in our system.  The best use case, in our opinion, is an object under the umbrella of IoT(Internet of Things).  The device model and endpoint for device creation can be described [here](https://sandbox.knetikcloud.com/api.html?ref=Devices/createDevice).  Many fields are optional so you have the freedom to define what a device is to you. 
+What constitutes a device?  Any physical object that can be uniquely ID'd can be considered a device in our system.  The best use case, in our opinion, is an object under the umbrella of IoT(Internet of Things).  Many fields are optional so you have the freedom to define what a device is to you. 
+
+The device model and endpoint for device creation can be described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Devices/createDevice).
 
 You can also perform device management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under IoT > Devices.
 
