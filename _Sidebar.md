@@ -3,9 +3,9 @@
 * [Home](https://github.com/knetikcloud/knetikcloud/wiki)
 * Getting started
   * [Creating an application](https://github.com/knetikcloud/knetikcloud/wiki/Creating-an-Application)
-  * Using the Admin Panel
+  * [Using the Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-Admin-Panel)
 * Beginner Setup
-  * Tools
+  * [Tools](https://github.com/knetikcloud/knetikcloud/wiki/Tools)
   * Authentication
   * Additional Properties
   * Templates
