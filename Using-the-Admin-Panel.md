@@ -12,17 +12,17 @@ Let's create a user in admin.  For this example, I'll be using the same domain c
 
 To access the admin panel, I will go directly to it at https://redwidget-widgetone.admin.sandbox.knetikcloud.com.
 
-(insert pic 1)
+![Login](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut1.png)
 
 Using the username (admin) and password I received in my email when setting up my application, I can log into the panel.
 
 ### Step 2. Navigation
 
-(insert pic 2)
+![Navigation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut2.png)
 
 The main page has Service selection on the left and graphs to track popular information like user registrations, purchases, etc.  Let's select the User Service under Users > Users.
 
-(insert pic 3)
+![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut3.png)
 
 ### Step 3: User Creation
 
@@ -30,11 +30,11 @@ Currently we have one user we can see, admin (which is who we are logged in as.)
 
 The following fields are required to create a new user: username, email, and password.  In this example I fill out these three (hiding my email and password) and give the user a display name as well.
 
-(insert pic 4)
+![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut4.png)
 
 Scroll down to the bottom right corner and click "Save and Close".  We will then return to the previous user list and see our new user.
 
-(insert pic 5)
+![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut5.png)
 
 Just that easy!  
 
