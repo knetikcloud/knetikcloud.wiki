@@ -26,7 +26,11 @@ The Device Service keeps track of devices (phones, PCs, TVs, thermostats, etc), 
   * [Device Breakdown](#device_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating a device](#creating_a_device)
-  * [Managing device users](#managing_deice_users)
+    * [Using Admin UI](#creating_a_device_admin)
+    * [Using the API](#creating_a_device_api)
+  * [Managing device users](#managing_device_users)
+    * [Using Admin UI](#managing_device_users_admin)
+    * [Using the API](#managing_device_users_api)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -58,9 +62,96 @@ Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if 
 
 ### <a name="managing_device_users"></a>Managing Device Users
 
-We will now add a user to our device.  For assistance in creating a user, please reference the [user service](user_service) guide.  
+We will now add a user to our device.  For assistance in creating a user, please reference the [User Service](user_service) guide.  
+
+#### <a name="managing_device_users_admin"></a>Using Admin UI
 
 [THIS SECTION WAITING ON AN ADMIN FIX]
+
+#### <a name="managing_device_users_api"></a>Using the REST API
+
+Inspecting the device created in the last example, **home_router_1**:
+
+`GET [YOUR_URL]/devices/home_router_1`
+
+response:
+
+```javascript
+{
+    "template": null,
+    "id": "home_router_1",
+    "owner": {
+        "id": 1,
+        "display_name": "admin",
+        "avatar_url": null,
+        "username": "admin"
+    },
+    "users": null,
+    "serial": null,
+    "mac_address": null,
+    "device_type": "null",
+    "make": "Netgear",
+    "model": "AC 1200",
+    "os": null,
+    "location": null,
+    "name": "Home Router 1",
+    "description": null,
+    "created_date": 1518726808,
+    "updated_date": 1518727674,
+    "tags": [],
+    "additional_properties": null
+}
+```
+
+Adding a user to the device (in this example, user 3, redwidgetuser1):
+
+`POST [YOUR_URL]/devices/home_router_1`
+
+with request body:
+
+```javascript
+[{"id": 3}]
+```
+
+response:
+
+```javascript
+{
+    "template": null,
+    "id": "home_router_1",
+    "owner": {
+        "id": 1,
+        "display_name": "admin",
+        "avatar_url": null,
+        "username": "admin"
+    },
+    "users": [
+        {
+            "id": 3,
+            "display_name": "Red Widget User 1",
+            "avatar_url": null,
+            "username": "redwidgetuser1"
+        }
+    ],
+    "serial": null,
+    "mac_address": null,
+    "device_type": "null",
+    "make": "Netgear",
+    "model": "AC 1200",
+    "os": null,
+    "location": null,
+    "name": "Home Router 1",
+    "description": null,
+    "created_date": 1518726808,
+    "updated_date": 1518727674,
+    "tags": [],
+    "additional_properties": null
+}
+```
+
+
+
+
 
 
 
