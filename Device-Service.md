@@ -4,6 +4,7 @@
 [swagger_api]: https://sandbox.knetikcloud.com/api.html?ref=Devices
 [crud_guide]: https://github.com/knetikcloud/knetikcloud/wiki/CRUD
 [user_service]: https://github.com/knetikcloud/knetikcloud/wiki/User-Service
+[config_service]: https://github.com/knetikcloud/knetikcloud/wiki/Config-Service
 [additional_properties]: https://github.com/stoutfiles/testwiki/wiki/Additional-Properties
 [templates]: https://github.com/stoutfiles/testwiki/wiki/Templates
 
@@ -150,10 +151,3 @@ response:
     "additional_properties": null
 }
 ```
-
-
-
-
-
-
-
