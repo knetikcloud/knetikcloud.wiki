@@ -1,7 +1,7 @@
 While you can fully use KnetikCloud with the REST API and our SDKs, we offer an Admin UI as well for ease-of-use.  
 
 There are two ways to access your admin panel.
- * Go directly to your admin panel at https://[YOUR-DOMAIN].admin.sandbox.knetikcloud.com
+ * Go directly to your admin panel at https://[YOUR-DOMAIN].sandbox.knetikcloud.com/admin
  * Go to your home page at https://[YOUR-DOMAIN].sandbox.knetikcloud.com and click the "Control Panel" link in the upper right.
 
 ## Creating a User
