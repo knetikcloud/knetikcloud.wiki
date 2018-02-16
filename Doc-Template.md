@@ -15,8 +15,9 @@ ADMIN_LOCATION
 [crud_guide]: https://github.com/knetikcloud/knetikcloud/wiki/CRUD
 [user_service]: https://github.com/knetikcloud/knetikcloud/wiki/User-Service
 [config_service]: https://github.com/knetikcloud/knetikcloud/wiki/Config-Service
-[additional_properties]: https://github.com/stoutfiles/testwiki/wiki/Additional-Properties
-[templates]: https://github.com/stoutfiles/testwiki/wiki/Templates
+[additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
+[templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
+
 
 SHORT SUMMARY  
 
