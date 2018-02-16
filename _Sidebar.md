@@ -52,9 +52,9 @@
 <li>Logs</li>
 <li>Media</li>
 <ul>
-<li>Artists</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Artist-Service">Artists</a></li>
 <li>Moderation</li>
-<li>Videos</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Video-Service">Videos</a></li>
 </ul>
 <li>Messaging</li>
 <ul>
