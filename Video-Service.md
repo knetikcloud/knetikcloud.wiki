@@ -35,7 +35,7 @@ Videos are moving pictures, usually with sound.
 
 Videos have a number of fields for information, though few are required. The rest are optional information your app can make use of as needed. They also support templates and additional properties which makes them much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]). Videos can be created and managed both via the admin panel and the API, depending on the needs of your app.
 
-When creating via admin, the video file will be uploaded and the url filled in automatically. To create programatically you can fill in a url of an existing media or use the [Amazon Web Service: S3](https://github.com/knetikcloud/knetikcloud/wiki/Amazon-S3) to upload your file. The url may be an internal reference of some type if an actual url is not needed for your use-case.
+When creating via admin, the video file will be uploaded and the url filled in automatically. To create programmatically you can fill in a url of an existing media or use the [Amazon Web Service: S3](https://github.com/knetikcloud/knetikcloud/wiki/Amazon-S3) to upload your file. The url may be an internal reference of some type if an actual url is not needed for your use-case.
 
 The video model and endpoints for video retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Media_Videos).
 
