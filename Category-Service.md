@@ -43,6 +43,8 @@ You can also perform category management in the [Admin Panel](https://github.com
 
 ### <a name="creating_a_category"></a>Creating a Category
 
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Categories/createCategory)
+
 `POST [YOUR_URL]/categories`
 
 request body:
