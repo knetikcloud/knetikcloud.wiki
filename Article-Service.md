@@ -35,7 +35,7 @@ Articles are mainly text content. They can be news posts, information, terms of 
 
 Articles consist mainly of a title and a body, both of which are text. They also support templates and additional properties which makes them much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]). Articles are typically created and managed via the admin panel and retrieved via the API, but the full management CRUD is available for any programmatic management needs.
 
-The article model and endpoints are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=/Content/Articles).
+The article model and endpoints are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Content_Articles).
 
 You can also perform article management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Content > Articles.
 
@@ -43,7 +43,7 @@ You can also perform article management in the [Admin Panel](https://github.com/
 
 ### <a name="creating_a_article"></a>Creating an article
 
-[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=/Content/Articles/createArticle)
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Content_Articles/createArticle)
 
 `POST [YOUR_URL]/articles`
 
