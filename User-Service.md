@@ -28,11 +28,12 @@ This is the most important module in the KnetikCloud eco-system. A lot of differ
   * [Creating a user](#creating_a_user)
     * [Using Admin UI](#creating_a_user_admin)
     * [Using the API](#creating_a_user_api)
-  * [Password Reset](#password_reset)
-    * [Using Admin UI](#password_reset_admin)
-    * [Using the API](#password_reset_api)
+  * [Password Change](#password_change)
+    * [Using Admin UI](#password_change_admin)
+    * [Using the API](#password_change_api)
 * [Advanced Examples](#advanced_examples)
   * [User Messages](#user_messages)
+  * [Password Reset](#password_reset)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -62,21 +63,21 @@ If you manage your own users, you will be required to declare them to KnetikClou
 
 Select the User Service under Users > Users.
 
-![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us1.png)
+![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/user-service/us1.png)
 
 Currently we have one user we can see, admin (which is who we are logged in as.)  Let's create another.  In the upper right corner, click the "Add New ->" button to begin adding a new user.
 
 The following fields are required to create a new user: username, email, and password.  In this example I fill out these three (hiding my email and password) and give the user a display name as well.
 
-![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us2.png)
+![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/user-service/us2.png)
 
 Scroll down to the bottom right corner and click "Save and Close".  We will then return to the previous user list and see our new user.
 
-![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us3.png)
+![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/user-service/us3.png)
 
 #### <a name="creating_a_user_api"></a>Using the API
 
-Note that users can't be deleted, so we will be making a second user after following the Admin UI example above.
+Note that users can't be deleted, so we will be making a second user after following the Admin UI example above.  We are making a call to the POST [/users](https://sandbox.knetikcloud.com/api.html?ref=Users/createUser) endpoint.
 
 `POST [YOUR_URL]/users`
 
@@ -127,18 +128,39 @@ response: (the email address has again been replaced here)
 }
 ```
 
+### <a name="password_change"></a>Password Change
 
+#### <a name="password_change_admin"></a>Using Admin UI
 
+Go to Users > Users and click on the user you'd like to change the password for.  In this example, we are selecting **redwidgetuser2**.
 
-### <a name="password_reset"></a>Password Reset
+![User redwidgetuser2](https://github.com/knetikcloud/knetikcloud/blob/master/images/user-service/us4.png)
 
-#### <a name="password_reset_admin"></a>Using Admin UI
+Select the "Change Password" button.  From here, enter the new password twice, and click "Update".
 
-#### <a name="password_reset_api"></a>Using the API
+![Password Update](https://github.com/knetikcloud/knetikcloud/blob/master/images/user-service/us5.png)
+
+#### <a name="password_change_api"></a>Using the API
+
+We will making a PUT call to the [/users/{id}/password endpoint](https://sandbox.knetikcloud.com/api.html?ref=Users/setPassword).  The id of our user is 4.
+
+`PUT [YOUR_URL]/users/4/password`
+
+request body:
+
+```javascript
+{
+  "value": "nd8der9f3gfn"
+}
+```
 
 ## <a name="advanced_examples"></a>Advanced Examples
 
 ### <a name="user_messages"></a>User Messages
+
+Example coming soon!
+
+### <a name="user_messages"></a>Password Reset
 
 Example coming soon!
 
