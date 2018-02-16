@@ -42,13 +42,16 @@ You can also perform vendor management in the [Admin Panel](https://github.com/k
 
 ### <a name="creating_a_vendor"></a>Creating a Vendor
 
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Store_Vendors/createVendor)
+
 `POST [YOUR_URL]/vendors`
 
 request body:
 
 ```javascript
 {
-  EXAMPLE REQUEST
+  "name": "BlueGizmo",
+  "active": true
 }
 ```
 
@@ -56,7 +59,22 @@ response:
 
 ```javascript
 {
-    EXAMPLE RESPONSE
+    "id": 4,
+    "name": "BlueGizmo",
+    "active": true,
+    "url": null,
+    "sales_email": null,
+    "support_email": null,
+    "primary_contact_name": null,
+    "primary_contact_phone": null,
+    "primary_contact_email": null,
+    "description": null,
+    "image_url": null,
+    "create_date": 1518808361,
+    "update_date": 1518808361,
+    "manual_approval": false,
+    "template": null,
+    "additional_properties": null
 }
 ```
 
