@@ -34,7 +34,7 @@ Artists are individuals or groups that have created media.
 ### <a name="artist_breakdown"></a>Artist Breakdown
 
 Artist information includes name, description and dates. They also support templates and additional properties which makes them much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]). Artists can be created and managed both via the admin panel and the API, depending on the needs of your app.
-Artists can then be referenced by [Videos](Video-Service). Additional information, such as which videos they have contributed to, will be updated automatically.
+Artists can then be referenced by [Videos](https://github.com/knetikcloud/knetikcloud/wiki/Video-Service). Additional information, such as which videos they have contributed to, will be updated automatically.
 
 The artist model and endpoints for artist retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Media_Artists).
 
