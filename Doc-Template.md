@@ -45,7 +45,7 @@ SHORT SUMMARY
 
 MORE DETAILED DESCRIPTION
 
-The REPLACE_UNCAPITALIZED_NAME model and endpoint for REPLACE_UNCAPITALIZED_NAME creation can be described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=REPLACE_SWAGGER_CREATE_REF).
+The REPLACE_UNCAPITALIZED_NAME model and endpoints for REPLACE_UNCAPITALIZED_NAME retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=REPLACE_SWAGGER_REF).
 
 You can also perform REPLACE_UNCAPITALIZED_NAME management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under ADMIN_LOCATION.
 
