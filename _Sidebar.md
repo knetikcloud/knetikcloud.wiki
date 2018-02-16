@@ -13,7 +13,7 @@
 <summary>Services</summary>
 <ul>
 <li>Activities</li>
-<li>AWS S3</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Video-Service">AWS S3<a/></li>
 <li>Authentication</li>
 <ul>
 <li>Clients</li>
