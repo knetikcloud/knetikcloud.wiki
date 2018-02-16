@@ -39,7 +39,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
 <li>Dispositions</li>
 <li>Fulfillment</li>
-<li>Gamification</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Gamification</a></li>
 <ul>
 <li>Achievements</li>
 <li>Leaderboards</li>
@@ -91,7 +91,7 @@
 <li>Expressions</li>
 <li>Globals</li>
 <li>Rules</li>
-<li>Triggers</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers">Triggers</a></li>
 <li>Variables</li>
 </ul>
 <li>Search</li>
