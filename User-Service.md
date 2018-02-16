@@ -60,7 +60,25 @@ If you manage your own users, you will be required to declare them to KnetikClou
 
 #### <a name="creating_a_user_admin"></a>Using Admin UI
 
+Select the User Service under Users > Users.
+
+![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut3.png)
+
+Currently we have one user we can see, admin (which is who we are logged in as.)  Let's create another.  In the upper right corner, click the "Add New ->" button to begin adding a new user.
+
+The following fields are required to create a new user: username, email, and password.  In this example I fill out these three (hiding my email and password) and give the user a display name as well.
+
+![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut4.png)
+
+Scroll down to the bottom right corner and click "Save and Close".  We will then return to the previous user list and see our new user.
+
+![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut5.png)
+
 #### <a name="creating_a_user_api"></a>Using the API
+
+Note that users can't be deleted, so we will be making a second user after following the Admin UI example above.
+
+
 
 ### <a name="password_reset"></a>Password Reset
 
