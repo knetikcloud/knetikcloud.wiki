@@ -24,14 +24,14 @@ The Group Service allows you to define a collection of users for sorting purpose
 
 ## Table of Contents 
 * [General Walkthrough](#general_walkthrough)
-  * [Group Breakdown](#groups_breakdown)
+  * [Group Breakdown](#group_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating a Group](#creating_a_group)
   * [Adding Members to a Group](#adding_members_to_a_group)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
-### <a name="vendor_breakdown"></a>Vendor Breakdown
+### <a name="group_breakdown"></a>Group Breakdown
 
 The Group Service is perfect if you want to place your users in different teams, organizations, etc.  Coupled with the [Chat Service](https://github.com/knetikcloud/knetikcloud/wiki/Chat-Service) and [Messaging Service](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service), you can target specific groups for different notification methods.
 
