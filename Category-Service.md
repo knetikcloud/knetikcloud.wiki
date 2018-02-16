@@ -51,7 +51,8 @@ request body:
 {
   "name": "Information",
   "active": true
-}```
+}
+```
 
 response:
 
@@ -62,6 +63,7 @@ response:
     "template": null,
     "additional_properties": {},
     "active": true
-}```
+}
+```
 
 Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Categories).
