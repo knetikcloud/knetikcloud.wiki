@@ -62,21 +62,71 @@ If you manage your own users, you will be required to declare them to KnetikClou
 
 Select the User Service under Users > Users.
 
-![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut3.png)
+![Navigation Users](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us1.png)
 
 Currently we have one user we can see, admin (which is who we are logged in as.)  Let's create another.  In the upper right corner, click the "Add New ->" button to begin adding a new user.
 
 The following fields are required to create a new user: username, email, and password.  In this example I fill out these three (hiding my email and password) and give the user a display name as well.
 
-![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut4.png)
+![User Creation](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us2.png)
 
 Scroll down to the bottom right corner and click "Save and Close".  We will then return to the previous user list and see our new user.
 
-![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/ut5.png)
+![User Added](https://github.com/knetikcloud/knetikcloud/blob/master/images/using-the-admin-panel/us3.png)
 
 #### <a name="creating_a_user_api"></a>Using the API
 
 Note that users can't be deleted, so we will be making a second user after following the Admin UI example above.
+
+`POST [YOUR_URL]/users`
+
+request body: (the password and email that was submitted has been replaced with "****" since this is not public information.  Please replace these fields with a password and email you have control over if you are following this example on your domain.
+
+```javascript
+{
+            "username": "redwidgetuser2",
+	    "password": "****",
+            "display_name": "Red Widget User 2",
+            "email": "****"
+}
+```
+response: (the email address has again been replaced here)
+
+```javascript
+{
+    "id": 4,
+    "username": "redwidgetuser2",
+    "display_name": "Red Widget User 2",
+    "avatar_url": null,
+    "email": "redwidgetuser2@mailinator.com",
+    "fullname": null,
+    "member_since": 1518757541,
+    "last_updated": 1518757541,
+    "last_activity": null,
+    "country_code": "USA",
+    "timezone_code": null,
+    "currency_code": "USD",
+    "language_code": null,
+    "template": null,
+    "additional_properties": null,
+    "mobile_number": null,
+    "first_name": null,
+    "last_name": null,
+    "gender": null,
+    "address": null,
+    "address2": null,
+    "city": null,
+    "state": null,
+    "postal_code": null,
+    "description": null,
+    "date_of_birth": null,
+    "password": "*****",
+    "tags": [],
+    "parents": [],
+    "children": []
+}
+```
+
 
 
 
