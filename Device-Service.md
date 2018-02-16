@@ -67,7 +67,7 @@ From the admin panel you will be able to edit and delete your devices as well.
 
 `POST [YOUR_URL]/devices`
 
-request:
+request body:
 
 ```javascript
 {
@@ -156,7 +156,7 @@ Adding a user to the device (in this example, user 3, redwidgetuser1):
 
 `POST [YOUR_URL]/devices/home_router_1`
 
-with request body:
+request body:
 
 ```javascript
 [{"id": 3}]
