@@ -1,1 +1,64 @@
-rfer
+<!---Page Links--->
+[base_url]: https://sandbox.knetikcloud.com
+[base_uri]: https://sandbox.knetikcloud.com/users
+[swagger_api]: https://sandbox.knetikcloud.com/api.html?ref=Users
+[additional_properties]: https://github.com/stoutfiles/testwiki/wiki/Additional-Properties
+[templates]: https://github.com/stoutfiles/testwiki/wiki/Templates
+
+This is the most important module in the KnetikCloud eco-system. A lot of different modules leverage it to associate resources with authenticated users, although not strictly required. It provides a lot of powerful features needed in most online games and applications.
+
+<blockquote>
+
+**URI:** /users
+
+**Service Endpoints/Models:** [Swagger API][swagger_api]
+
+**Supported Features:** [Additional Properties][additional_properties], [Templates][templates]
+
+**Prerequisites:** None
+
+</blockquote>
+
+## Table of Contents 
+* [General Walkthrough](#general_walkthrough)
+  * [Registration](#registration)
+  * [Default vs Custom Role](#default_vs_custom_role)
+  * [Linking your own users](#linking_your_own_users)
+* [Basic Examples](#basic_examples)
+  * [Creating a user](#creating_a_user)
+  * [Password Reset](#password_reset)
+* [Advanced Examples](#advanced_examples)
+  * [User Messages](#user_messages)
+
+## <a name="general_walkthrough"></a>General Walkthrough
+
+### <a name="registration"></a>Registration
+
+For users to be authenticated and access protected endpoints, they must first be registered in the system. If you already have your own user management system, you will still need to create user accounts in KnetikCloud and pair them with your own, as described in the next section.
+
+You can register users by calling the POST /users endpoint. This is one of the few POST endpoints that are actually public and cannot be blocked at the time of writing. This means users can call this endpoint directly from the client (browser for example) without requiring any credential of any sort.
+
+The user resource is pretty self explanatory, and supports additional properties to augment the default ones. There is only a minimun information required, only the necessary properties to enable authentication and uniquely identify accounts
+
+### <a name="default_vs_custom_role"></a>Default vs Custom Role
+
+By default, the system provides a rule to automatically assign ROLE_USER to newly created users. This can be overwritten by updating the BRE rule in the control panel and specifying your own ROLE. The rule can also be disabled to allow for account verification for example. In this case you will need to create an additional rule to assign the desired role with your own conditions.
+
+You can also assign a role directly in the control panel. Admin users by default will need to register as regular users, and be upgraded by a peer. This could be automated by building a custom rule that look for a secret key in one of the user's additional properties.
+
+### <a name="linking_your_own_users"></a>Linking your own users
+
+If you manage your own users, you will be required to declare them to KnetikCloud if you want them to do anything useful in our system. The easiest way to do this is to register the users with KnetikCloud at the same time as you're registering them in your system and copy the KnetikCloud user ID in your own database for future reference.
+
+## <a name="basic_examples"></a>Basic Examples
+
+### <a name="creating_a_user"></a>Creating a user
+
+### <a name="password_reset"></a>Password Reset
+
+## <a name="advanced_examples"></a>Advanced Examples
+
+### <a name="user_messages"></a>User Messages
+
+Example coming soon!
+
