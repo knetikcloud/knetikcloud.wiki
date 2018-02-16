@@ -58,7 +58,15 @@ If you manage your own users, you will be required to declare them to KnetikClou
 
 ### <a name="creating_a_user"></a>Creating a user
 
+#### <a name="creating_a_user_admin"></a>Using Admin UI
+
+#### <a name="creating_a_user_api"></a>Using the API
+
 ### <a name="password_reset"></a>Password Reset
+
+#### <a name="password_reset_admin"></a>Using Admin UI
+
+#### <a name="password_reset_api"></a>Using the API
 
 ## <a name="advanced_examples"></a>Advanced Examples
 
