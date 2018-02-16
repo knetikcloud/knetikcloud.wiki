@@ -39,9 +39,9 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
 <li>Dispositions</li>
 <li>Fulfillment</li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Gamification</a></li>
+<li>Gamification</li>
 <ul>
-<li>Achievements</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Achievements</a></li>
 <li>Leaderboards</li>
 <li>Leveling</li>
 <li>Metrics</li>
