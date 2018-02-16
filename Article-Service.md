@@ -43,6 +43,8 @@ You can also perform article management in the [Admin Panel](https://github.com/
 
 ### <a name="creating_a_article"></a>Creating an article
 
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=/Content/Articles/createArticle)
+
 `POST [YOUR_URL]/articles`
 
 request body:
