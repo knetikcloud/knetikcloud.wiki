@@ -53,6 +53,8 @@ You can also perform REPLACE_UNCAPITALIZED_NAME management in the [Admin Panel](
 
 ### <a name="creating_a_REPLACE_UNCAPITALIZED_NAME"></a>Creating a REPLACE_CAPITALIZED_NAME
 
+[API Documentation](REPLACE_SWAGGER_CREATE_REF)
+
 `POST [YOUR_URL]/REPLACE_URI`
 
 request body:
