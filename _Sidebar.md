@@ -26,12 +26,12 @@
 <li>Challenges</li>
 <li>Rewards</li>
 </ul>
-<li>Categories</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Categories-Service">Categories</a></li>
 <li>Chat</li>
 <li>Configs</li>
 <li>Content</li>
 <ul>
-<li>Articles</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Articles-Service">Articles</a></li>
 <li>Comments</li>
 <li>Polls</li>
 </ul>
