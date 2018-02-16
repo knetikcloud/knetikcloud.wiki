@@ -47,6 +47,8 @@ You can also perform device management in the [Admin Panel](https://github.com/k
 
 ### <a name="creating_a_user"></a>Creating a Device
 
+#### <a name="creating_a_user_admin"></a>Using Admin UI
+
 Let's first create a device in the Admin Panel.  Select IoT > Devices.
 
 ![Navigation](https://github.com/knetikcloud/knetikcloud/blob/master/images/device-service/ds1.png)
@@ -61,6 +63,50 @@ Head back to the main list to see your new device.
 
 From the admin panel you will be able to edit and delete your devices as well.
 
+#### <a name="creating_a_user_api"></a>Using the API
+
+`POST [YOUR_URL]/devices`
+
+request:
+
+```javascript
+{
+  "id": "home_router_1",
+  "make": "Netgear",
+  "model": "AC 1200",
+  "name": "Home Router 1"
+}
+```
+
+response:
+
+```javascript
+{
+    "template": null,
+    "id": "home_router_1",
+    "owner": {
+        "id": 1,
+        "display_name": "admin",
+        "avatar_url": null,
+        "username": "admin"
+    },
+    "users": null,
+    "serial": null,
+    "mac_address": null,
+    "device_type": null,
+    "make": "Netgear",
+    "model": "AC 1200",
+    "os": null,
+    "location": null,
+    "name": "Home Router 1",
+    "description": null,
+    "created_date": 1518753314,
+    "updated_date": 1518753314,
+    "tags": [],
+    "additional_properties": null
+}
+```
+
 Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Devices).
 
 ### <a name="managing_device_users"></a>Managing Device Users
@@ -69,7 +115,7 @@ We will now add a user to our device.  For assistance in creating a user, please
 
 #### <a name="managing_device_users_admin"></a>Using Admin UI
 
-[THIS SECTION WAITING ON AN ADMIN FIX]
+This is not currently supported by the Admin UI.  Coming soon!
 
 #### <a name="managing_device_users_api"></a>Using the REST API
 
