@@ -33,7 +33,7 @@
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Article-Service">Articles</a></li>
 <li>Comments</li>
-<li>Polls</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Poll-Service">Polls</a></li>
 </ul>
 <li>Currencies</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
