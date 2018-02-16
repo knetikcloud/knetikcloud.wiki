@@ -114,7 +114,7 @@
 <ul>
 <li>Properties</li>
 </ul>
-<li><a href="">Users</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/User-Service">Users</a></li>
 <ul>
 <li>Addresses</li>
 <li>Friendships</li>
