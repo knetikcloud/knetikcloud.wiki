@@ -26,7 +26,11 @@ This is the most important module in the KnetikCloud eco-system. A lot of differ
   * [Linking your own users](#linking_your_own_users)
 * [Basic Examples](#basic_examples)
   * [Creating a user](#creating_a_user)
+    * [Using Admin UI](#creating_a_user_admin)
+    * [Using the API](#creating_a_user_api)
   * [Password Reset](#password_reset)
+    * [Using Admin UI](#password_reset_admin)
+    * [Using the API](#password_reset_api)
 * [Advanced Examples](#advanced_examples)
   * [User Messages](#user_messages)
 
