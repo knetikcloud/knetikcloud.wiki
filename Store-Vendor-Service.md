@@ -8,7 +8,7 @@
 [additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
-The Vendor Service allows you to define multiple sellers for your storefront. 
+The Store Vendor Service allows you to define multiple sellers for your storefront. 
 
 <blockquote>
 
