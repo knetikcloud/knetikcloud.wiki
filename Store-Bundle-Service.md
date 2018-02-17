@@ -8,7 +8,7 @@
 [additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
-SHORT SUMMARY  
+The Store Bundle Service allows you to group items together as one item. 
 
 <blockquote>
 
@@ -32,7 +32,7 @@ SHORT SUMMARY
 
 ### <a name="store_bundle_breakdown"></a>Store Bundle Breakdown
 
-MORE DETAILED DESCRIPTION
+By setting up bundle items, the store owner can apply discounts for rewarded customers for purchasing a block of items.
 
 The store bundle model and endpoints for store bundle retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Store_Bundles).
 
@@ -51,129 +51,18 @@ request body:
 ```javascript
 {
 	"behaviors": [],
-	"bundled_skus": [{
-		"price_override": 3.33,
-		"quantity": 1,
-		"discount": 0,
-		"item": {
-			"id": 2,
-			"name": "Gear",
-			"short_description": "This is a gear.",
-			"long_description": "",
-			"sort": 500,
-			"created_date": 1518841966,
-			"updated_date": 1518841966,
-			"type_hint": "item",
-			"unique_key": "gear",
-			"behaviors": [],
-			"tags": [],
-			"category": null,
-			"template": null,
-			"additional_properties": {},
-			"geo_policy_type": null,
-			"geo_country_list": [],
-			"skus": [{
-				"sku": "yellow_gear",
-				"original_price": 3.33,
-				"price": 3.33,
-				"sale_name": null,
-				"sale_id": null,
-				"description": "This is a yellow gear.",
-				"inventory": 15,
-				"currency_code": "USD",
-				"min_inventory_threshold": null,
-				"start_date": null,
-				"stop_date": null,
-				"published": true,
-				"additional_properties": {},
-				"not_displayable": false,
-				"not_available": false
-			}, {
-				"sku": "blue_gear",
-				"original_price": 5.2,
-				"price": 5.2,
-				"sale_name": null,
-				"sale_id": null,
-				"description": "This is a blue gear.",
-				"inventory": 10,
-				"currency_code": "USD",
-				"min_inventory_threshold": null,
-				"start_date": null,
-				"stop_date": null,
-				"published": true,
-				"additional_properties": {},
-				"not_displayable": false,
-				"not_available": false
-			}],
-			"shipping_tier": 0,
-			"vendor_id": 2,
-			"displayable": true,
-			"store_start": null,
-			"store_end": null
-		},
-		"sku": "yellow_gear"
-	}, {
-		"price_override": 5.2,
-		"quantity": 1,
-		"discount": 0,
-		"item": {
-			"id": 2,
-			"name": "Gear",
-			"short_description": "This is a gear.",
-			"long_description": "",
-			"sort": 500,
-			"created_date": 1518841966,
-			"updated_date": 1518841966,
-			"type_hint": "item",
-			"unique_key": "gear",
-			"behaviors": [],
-			"tags": [],
-			"category": null,
-			"template": null,
-			"additional_properties": {},
-			"geo_policy_type": null,
-			"geo_country_list": [],
-			"skus": [{
-				"sku": "yellow_gear",
-				"original_price": 3.33,
-				"price": 3.33,
-				"sale_name": null,
-				"sale_id": null,
-				"description": "This is a yellow gear.",
-				"inventory": 15,
-				"currency_code": "USD",
-				"min_inventory_threshold": null,
-				"start_date": null,
-				"stop_date": null,
-				"published": true,
-				"additional_properties": {},
-				"not_displayable": false,
-				"not_available": false
-			}, {
-				"sku": "blue_gear",
-				"original_price": 5.2,
-				"price": 5.2,
-				"sale_name": null,
-				"sale_id": null,
-				"description": "This is a blue gear.",
-				"inventory": 10,
-				"currency_code": "USD",
-				"min_inventory_threshold": null,
-				"start_date": null,
-				"stop_date": null,
-				"published": true,
-				"additional_properties": {},
-				"not_displayable": false,
-				"not_available": false
-			}],
-			"shipping_tier": 0,
-			"vendor_id": 2,
-			"displayable": true,
-			"store_start": null,
-			"store_end": null
-		},
-		"sku": "blue_gear"
-	}],
+	"bundled_skus": [
+        {
+            "sku": "yellow_gear",
+            "quantity": 1,
+            "price_override": 3.33
+        },
+        {
+            "sku": "blue_gear",
+            "quantity": 1,
+            "price_override": 5.2
+        }
+    ],
 	"displayable": true,
 	"geo_country_list": [],
 	"name": "Gear Bundle",
@@ -188,14 +77,7 @@ request body:
 	"tags": [],
 	"unique_key": "gear_bundle",
 	"type_hint": "bundle_item",
-	"vendor_id": 2,
-	"additional_properties": {
-		"_thumbnail": {
-			"type": "image",
-			"url": "",
-			"name": "_thumbnail"
-		}
-	}
+	"vendor_id": 2
 }
 ```
 
