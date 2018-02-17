@@ -44,7 +44,7 @@ You can also perform store item management in the [Admin Panel](https://github.c
 
 [API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Store/createStoreItem)
 
-In this example, we will create a store item (gear) with two different versions of it, a yellow gear and a blue gear, both with different costs per item and inventory amount.  
+In this example, we will create a store item (gear) with two different versions of it, a yellow gear and a blue gear, both with different costs per item and inventory amount.  We are currently using a different vendor than the default vendor of Knetik.  You can (and should) [create your own vendor](https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service).
 
 `POST [YOUR_URL]/store/items`
 
