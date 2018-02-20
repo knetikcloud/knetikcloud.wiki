@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-Triggers are an element of the [Rules Engine](https://github.com/knetikcloud/knetikcloud/wiki/Rules-Engine) which define the events that occur in the system that rules may act upon.
+Triggers are an element of the [Rule Engine](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine) which define the events that occur in the system that rules may act upon.
 
 <blockquote>
 
