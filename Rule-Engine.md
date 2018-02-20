@@ -17,5 +17,5 @@ The rule engine as a whole is an advanced feature. To get started with it see th
   * The main player. Maps actions to run for a trigger.
 * [Triggers](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers)
   * Define events that occur in the system and rules can be triggered by.
-* [Variables](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers)
-  * Define events that occur in the system and rules can be triggered by.
+* [Variables](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Variables)
+  * A list of data types available in the system.
