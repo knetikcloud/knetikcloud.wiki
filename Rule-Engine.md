@@ -1,6 +1,6 @@
 The Rules Engine is a flexible system that allows you to customize how the system behaves. It can be thought of as a "cause and effects" engine where Rules define what Actions occur when a given Event happens. The Rules Engine is mostly managed through the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel), but all elements can also be managed by the API.
 
-The rule engine as a whole is an advanced feature. To get started with it see the Rules Engine > Rules section of the admin and inspect some of the systems rules to see examples. You can also read up on the individual parts below.
+The rule engine as a whole is an advanced feature. To get started with it see the Rules Engine > Rules section of the admin and inspect some of the systems rules to see examples. You can also read up on the individual parts below, in particular "Events" for details on how to fire a custom trigger you create in the admin panel.
 
 ## Table of Contents 
 * [Actions](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions)
