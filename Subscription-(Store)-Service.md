@@ -1,13 +1,3 @@
-<!---
-This is a template for service pages. Be sure to replace the following placeholders:
-REPLACE_URI
-REPLACE_SWAGGER_REF
-REPLACE_CAPITALIZED_NAME
-REPLACE_UNCAPITALIZED_NAME
-REPLACE_SWAGGER_CREATE_REF
-ADMIN_LOCATION
-
--->
 <!---Page Links--->
 [base_url]: https://sandbox.knetikcloud.com
 [base_uri]: https://sandbox.knetikcloud.com/subscriptions
