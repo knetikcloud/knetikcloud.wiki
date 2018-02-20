@@ -87,7 +87,7 @@
 <ul>
 <li>Actions</li>
 <li>Categories</li>
-<li>Events</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Event">Events</a></li>
 <li>Expressions</li>
 <li>Globals</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules">Rules</a></li>
