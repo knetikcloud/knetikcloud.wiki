@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-Leveling Schemas define a line of progression that users can make progress along to encourage enagement and reward participation or achievement. 
+Leveling Schemas define a line of progression that users can make progress along to encourage engagement and reward participation or achievement. 
 
 <blockquote>
 
@@ -35,11 +35,11 @@ Leveling Schemas define a line of progression that users can make progress along
 
 ### <a name="leveling_schema_breakdown"></a>Leveling Schema Breakdown
 
-A Leveling Schema defines an ordered set of Tiers that users can progress along. How that progress is measured is determined by the app but games played, games won or a more involed experience point calculation are all reasonable examples. They also support templates and additional properties on both the schema and on each tier within,  which makes their details much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]).
+A Leveling Schema defines an ordered set of Tiers that users can progress along. How that progress is measured is determined by the app but games played, games won or a more involved experience point calculation are all reasonable examples. They also support templates and additional properties on both the schema and on each tier within,  which makes their details much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]).
 
 An admin first creates a leveling schema through the the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Gamification > Levels. They can set a name, description and add any additional details, images, or other data they want. They can also select to "Use an existing trigger" to automatically create a basic [Rule Engine Rule](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules) to award progress  based on an existing [Rule Engine Trigger](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers) to the user referenced in that trigger (one progress per event). Otherwise, progress will only be awarded by direct api calls or custom rules.
 
-The admin also defines the list of Tiers within the leveling schema. These corrospond to "levels" in a role playing game analogy, though one can use whatever terminology fits their needs. Each tier has a name and a required progress which indicates how much progress on the leveling schema the user needs before unlocking that tier. Users are generally considered to be on the tier with the highest required progress that the have reached (the tier list will reorganize by required progress if a later tier created has a lower requirement).
+The admin also defines the list of Tiers within the leveling schema. These correspond to "levels" in a role playing game analogy, though one can use whatever terminology fits their needs. Each tier has a name and a required progress which indicates how much progress on the leveling schema the user needs before unlocking that tier. Users are generally considered to be on the tier with the highest required progress that the have reached (the tier list will reorganize by required progress if a later tier created has a lower requirement).
 
 The leveling schema model and endpoints for leveling schema retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Gamification_Leveling).
 
@@ -56,7 +56,7 @@ request body:
 ```javascript
 {
   "name": "Return Visitor",
-  "description": "Tracks users returning to the site reaptedly",
+  "description": "Tracks users returning to the site repeatedly",
   "tiers": [
     {
       "name": "First Timer",
@@ -80,7 +80,7 @@ response:
 ```javascript
 {
     "name": "Return Visitor",
-    "description": "Tracks users returning to the site reaptedly",
+    "description": "Tracks users returning to the site repeatedly",
     "trigger_event_name": "user_login",
     "additional_properties": {},
     "tiers": [
