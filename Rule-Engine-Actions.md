@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-Actions are effects that [Rules](https://github.com/knetikcloud/knetikcloud/wiki/Rules-Engine-Rules) can run in response to a [Triggers](https://github.com/knetikcloud/knetikcloud/wiki/Rules-Engine-Triggers).
+Actions are effects that [Rules](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules) can run in response to a [Triggers](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers).
 
 <blockquote>
 
