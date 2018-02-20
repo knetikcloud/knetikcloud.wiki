@@ -36,7 +36,7 @@ Triggers are an element of the [Rules Engine][rules_engine] which define the eve
 
 Triggers define an event that occurs in the system. It consists of a unique event_name and a list of parameters that define the relevant data that the events will include. The system comes with a large number of predefined system triggers that will be fired automatically when the time comes. Additional custom triggers can be added through the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Rule Engine > Triggers, but must be fired through an external call with the relevant data.
 
-Each parameter to a trigger has a "type". The types have a base (integer, string, etc) that indicates the data type to send, but types categorize further to prevent mismatch. Some types also correspond to a resource and if included the sub-properties will be automatically listed afterwards (e.g. user.username, user.email, etc). The sub properties need not be sent when firing a [Rule Engine Event](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Event) .
+Each parameter to a trigger has a "type". The types have a base (integer, string, etc) that indicates the data type to send, but types categorize further to prevent mismatch. Some types also correspond to a resource and if included the sub-properties will be automatically listed afterwards (e.g. user.username, user.email, etc). The sub properties need not be sent when firing a [Rule Engine Event](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Events).
 
 The trigger model and endpoints for trigger retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Rule_Engine_Triggers).
 
