@@ -18,8 +18,7 @@ ADMIN_LOCATION
 [additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
-
-SHORT SUMMARY  
+The Subscription Service allows you to charge a user on a set schedule.
 
 <blockquote>
 
@@ -43,7 +42,7 @@ SHORT SUMMARY
 
 ### <a name="subscription_breakdown"></a>Subscription Breakdown
 
-MORE DETAILED DESCRIPTION
+When a user purchases a subscription, you can trigger the purchase to reward the user items and/or give them permissions to access new areas of your site.  The reverse can happen when they cancel or stop paying their subscription.  
 
 The subscription model and endpoints for subscription retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Store_Subscriptions).
 
