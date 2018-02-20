@@ -61,7 +61,22 @@ request body:
 
 ```javascript
 {
-  EXAMPLE REQUEST
+	"name": "RedWidget Subscription 1",
+	"plans": [{
+		"currency_code": "USD",
+		"published": true,
+		"consolidated": true,
+		"billing_cycle_unit": "month",
+		"billing_cycle_length": 1,
+		"name": "Subscription Plan 1",
+		"recurring_fee": 5,
+		"initial_fee": 1,
+		"reactivation_fee": 1.5,
+		"late_payment_fee": 2
+	}],
+	"short_description": "This is our first subscription.",
+	"unique_key": "redwidget_subscription_1",
+	"vendor_id": 2
 }
 ```
 
@@ -69,7 +84,67 @@ response:
 
 ```javascript
 {
-    EXAMPLE RESPONSE
+	"id": 9,
+	"consolidation_day_of_month": null,
+	"plans": [{
+		"id": "2f426cd0-415e-40f4-b53a-8732d9272d99",
+		"name": "Subscription Plan 1",
+		"published": true,
+		"consolidated": true,
+		"currency_code": "USD",
+		"start_date": null,
+		"end_date": null,
+		"initial_fee": 1.00,
+		"first_billing_cycle_length": null,
+		"first_billing_cycle_unit": null,
+		"max_cycles": null,
+		"migrate_to_plan": null,
+		"recurring_fee": 5.00,
+		"billing_cycle_length": 1,
+		"billing_cycle_unit": "month",
+		"min_cycles": null,
+		"reactivation_fee": 1.50,
+		"late_payment_fee": 2.00,
+		"grace_period": 10,
+		"max_bill_attempts": 3,
+		"locked": false,
+		"initial_sku": "REDWIDGET-SUBSCRIPTI-INITIAL-QKJQKS",
+		"recurring_sku": "REDWIDGET-SUBSCRIPTI-RECURRING-MFHSTN",
+		"reactivation_sku": "REDWIDGET-SUBSCRIPTI-REACTIVATION-ZYFGEI",
+		"late_payment_sku": "REDWIDGET-SUBSCRIPTI-LATE-HMSWWZ",
+		"additional_properties": {}
+	}],
+	"availability": null,
+	"name": "RedWidget Subscription 1",
+	"short_description": "This is our first subscription.",
+	"long_description": null,
+	"sort": 500,
+	"created_date": 1519136132,
+	"updated_date": 1519136132,
+	"unique_key": "redwidget_subscription_1",
+	"template": null,
+	"geo_policy_type": null,
+	"geo_country_list": [],
+	"vendor_id": 2,
+	"displayable": true,
+	"store_start": null,
+	"store_end": null,
+	"tags": [],
+	"category": null,
+	"behaviors": [{
+		"type_hint": "fulfillable",
+		"type_name": "inventory",
+		"description": "Allows an item to be fulfilled from a given fulfillment type"
+	}],
+	"additional_properties": {
+		"_thumbnail": {
+			"type": "image",
+			"url": "",
+			"description": null,
+			"file_type": null,
+			"crc": null
+		}
+	}
 }
 ```
 
