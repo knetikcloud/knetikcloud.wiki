@@ -25,7 +25,7 @@ The Entitlement Service lets you create an item that isn't purchaseable.
 
 ## Table of Contents 
 * [General Walkthrough](#general_walkthrough)
-  * [REPLACE_CAPITALIZED_NAME Breakdown](#entitlement_breakdown)
+  * [Entitlement Breakdown](#entitlement_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating a Entitlement](#creating_an_entitlement)
 
