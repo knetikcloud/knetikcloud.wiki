@@ -88,7 +88,7 @@ Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if 
 
 ### <a name="awarding_an_achievement"></a>Awarding an Achievement
 
-When the user accomplishes the achievement requirements, or makes progress towards the award, a call can be made to add progress. Negative values can be used to remove progress and there is another endpoint to directly set the current progress total. Note that this specific example, which increments progress towards an achievement which is awarded based on the user_login trigger, is presumably unneeded as progress will be given automatically when the user retrieves an oauth token.
+When the user accomplishes the achievement requirements, or makes progress towards the award, a call can be made to add progress. Negative values can be used to remove progress and there is another endpoint to directly set the current progress total (achievements already earned are not lost). Note that this specific example, which increments progress towards an achievement which is awarded based on the user_login trigger, is presumably unneeded as progress will be given automatically when the user retrieves an oauth token.
 
 [API Documentation](Gamification_Achievements/incrementAchievementProgress)
 
