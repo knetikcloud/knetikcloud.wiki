@@ -90,7 +90,7 @@
 <li>Events</li>
 <li>Expressions</li>
 <li>Globals</li>
-<li>Rules</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules">Rules</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers">Triggers</a></li>
 <li>Variables</li>
 </ul>
