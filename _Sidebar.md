@@ -86,13 +86,13 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine">Rule Engine</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions">Actions</a></li>
-<li>Categories</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Categories">Categories</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Events">Events</a></li>
-<li>Expressions</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Expressions">Expressions</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Globals">Globals</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules">Rules</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers">Triggers</a></li>
-<li>Variables</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Variables">Variables</a></li>
 </ul>
 <li>Search</li>
 <li>Social</li>
