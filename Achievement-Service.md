@@ -97,7 +97,9 @@ When the user acomplishes the achievement requirements, or makes progress toward
 request body:
 
 ```javascript
-1
+{
+  "value": 1
+}
 ```
 
 response:
