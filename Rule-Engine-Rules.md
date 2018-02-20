@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-A Rule combines a [Trigger](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers) and one or more [Actions](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions) to add logic to existing systems.
+Rules are an element of the [Rules Engine](https://github.com/knetikcloud/knetikcloud/wiki/Rules-Engine) that combine a [Trigger](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers) and one or more [Actions](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions) to add logic to existing systems.
 
 <blockquote>
 
