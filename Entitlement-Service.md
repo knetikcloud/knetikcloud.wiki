@@ -37,7 +37,7 @@ An entitlement item is an item that a user may only earn and not purchase.  If y
 
 The entitlement model and endpoints for entitlement retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Users_Inventory).
 
-You can also perform REPLACE_UNCAPITALIZED_NAME management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under ADMIN_LOCATION.
+You can also perform REPLACE_UNCAPITALIZED_NAME management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Objects > Entitlements.
 
 ## <a name="basic_examples"></a>Basic Examples
 
