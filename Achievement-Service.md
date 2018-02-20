@@ -35,7 +35,7 @@ Achievements are a way to track user accomplishments and reward engagement.
 
 ### <a name="achievement_breakdown"></a>Achievement Breakdown
 
-Achievements can also be called Trophies, Badges, Awards or whatever suits the needs of your system. They represent an acomplishment a user has made and rewards them, typically with a bit of flair but tangable rewards are possible as well. They also support templates and additional properties which makes their details much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]).
+Achievements can also be called Trophies, Badges, Awards or whatever suits the needs of your system. They represent an accomplishment a user has made and rewards them, typically with a bit of flair but tangible rewards are possible as well. They also support templates and additional properties which makes their details much more flexible (see [Additional Properties][additional_properties] and [Templates][templates]).
 
 An admin first creates an achievement through the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Gamification > Achievement. They can set a name, required progress and add any additional details, images, or other data they want. They can also select to "Use an existing trigger" to automatically create a basic [Rule Engine Rule](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules) to award the achievement based on an existing [Rule Engine Trigger](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers) to the user referenced in that trigger (one progress per event). Otherwise, the achievement will only be awarded by direct api calls or custom rules.
 
@@ -88,7 +88,7 @@ Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if 
 
 ### <a name="awarding_an_achievement"></a>Awarding an Achievement
 
-When the user acomplishes the achievement requirements, or makes progress towards the award, a call can be made to add progress. Negative values can be used to remove progress and there is another endpoint to directly set the current progress total. Note that this specific example, which increments progress toweards an achievement which is awarded based on the user_login trigger, is presumably unneeded as progress will be given automatically when the user retireves an oauth token.
+When the user accomplishes the achievement requirements, or makes progress towards the award, a call can be made to add progress. Negative values can be used to remove progress and there is another endpoint to directly set the current progress total. Note that this specific example, which increments progress towards an achievement which is awarded based on the user_login trigger, is presumably unneeded as progress will be given automatically when the user retrieves an oauth token.
 
 [API Documentation](Gamification_Achievements/incrementAchievementProgress)
 
