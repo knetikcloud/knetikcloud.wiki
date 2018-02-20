@@ -83,7 +83,7 @@
 <li>Usage</li>
 <li>Users</li>
 </ul>
-<li>Rule Engine</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine">Rule Engine</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions">Actions</a></li>
 <li>Categories</li>
