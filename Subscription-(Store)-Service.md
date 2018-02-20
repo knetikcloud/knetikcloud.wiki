@@ -36,7 +36,7 @@ When a user purchases a subscription, you can trigger the purchase to reward the
 
 The subscription model and endpoints for subscription retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Store_Subscriptions).
 
-You can also perform subscription management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Store ? Subscriptions.
+You can also perform subscription management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Store > Subscriptions.
 
 ## <a name="basic_examples"></a>Basic Examples
 
