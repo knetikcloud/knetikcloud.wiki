@@ -43,7 +43,7 @@
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Achievements</a></li>
 <li>Leaderboards</li>
-<li>Leveling</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Leveling-Service">Leveling</a></li>
 <li>Metrics</li>
 <li>Trivia</li>
 </ul>
