@@ -13,7 +13,7 @@
 <summary>Services</summary>
 <ul>
 <li>Activities</li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Amazon-S3">AWS S3<a/></li>
+<li>AWS S3</li>
 <li>Authentication</li>
 <ul>
 <li>Clients</li>
@@ -21,9 +21,9 @@
 <li>Roles</li>
 <li>Tokens</li>
 </ul>
-<li>Campaigns</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service">Campaigns</a></li>
 <ul>
-<li>Challenges</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service">Challenges</a></li>
 <li>Rewards</li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Category-Service">Categories</a></li>
@@ -102,13 +102,13 @@
 </ul>
 <li>Store</li>
 <ul>
-<li>Bundles</li>
-<li>Coupons</li>
-<li>Sales</li>
-<li>Shipping</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Bundle-Service">Bundles</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Coupon-Service">Coupons</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Sale-Service">Sales</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Shipping-Service">Shipping</a></li>
 <li>Shopping Carts</li>
-<li>Subscriptions</li>
-<li>Vendors</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Subscription-(Store)-Service">Subscriptions</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service">Vendors</a></li>
 </ul>
 <li>Templates</li>
 <ul>
@@ -118,8 +118,8 @@
 <ul>
 <li>Addresses</li>
 <li>Friendships</li>
-<li>Groups</li>
-<li>Inventory</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Group-Service">Groups</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Inventory</li>
 <li>Relationships</li>
 <li>Subscriptions</li>
 </ul>
