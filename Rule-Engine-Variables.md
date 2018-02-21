@@ -33,11 +33,9 @@ Variable types ensure that data within the [Rule Engine](https://github.com/knet
 
 ### <a name="variables_breakdown"></a>Variables Breakdown
 
-The data in [Triggers](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers), the parameters for [Actions](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions), the returns from operations and more are all typed. There are a few base types (integer, string, boolean, etc) and many specialized types that extend them (user, invoice, etc). 
+The data in [Triggers](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers), the parameters for [Actions](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Actions), the returns from operations and more are all typed. There are a few base types (integer, string, boolean, etc) and many specialized types that extend them (user, invoice, etc). When building a [Rule](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules), types must match up to ensure that when an action needs a user it doesn't instead get an article.
 
-A few of these are marked as "enumerable", like user, indicating they come from a set endpoint and can be listed. They also tend to have additional sub-properties available, such as user.username.
-
-The variable type model and endpoints for retrieval are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Rule_Engine_Variables). These endpoints are mainly for informational use to populate listings, but are provided for the curious.
+A few of these types are marked as "enumerable", like user, indicating they come from a set endpoint and can be listed. They also tend to have additional sub-properties available, such as user.username. The variable type model and endpoints for retrieval are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Rule_Engine_Variables). These endpoints are mainly for informational use to populate listings, but are provided for the curious. In general, one need only use the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) to work with rules and triggers, and the types will be listed there.
 
 ## <a name="basic_examples"></a>Basic Examples
 
