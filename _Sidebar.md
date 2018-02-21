@@ -12,7 +12,11 @@
 <details>
 <summary>Services</summary>
 <ul>
-<li>Activities</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities">Activities</a></li>
+<ul>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Service">Activity Definition</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service">Activity Occurrence</a></li>
+</ul>
 <li>AWS S3</li>
 <li>Authentication</li>
 <ul>
