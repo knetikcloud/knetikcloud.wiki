@@ -28,6 +28,7 @@ Activity Occurrences are instances of a group of users participating in an [Acti
   * [Activity Occurrence Breakdown](#activity_occurrence_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating an occurrence](#creating_an_occurrence)
+  * [Listing occurrences](#listing_occurrences)
   * [Joining an occurrence](#joining_an_occurrence)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
