@@ -30,6 +30,9 @@ Activity Occurrences are instances of a group of users participating in an [Acti
   * [Creating an occurrence](#creating_an_occurrence)
   * [Listing occurrences](#listing_occurrences)
   * [Joining an occurrence](#joining_an_occurrence)
+  * [Setting Player Status](#setting_player_status)
+  * [Setting Occurrence Status](#setting_occurrence_status)
+  * [Reporting Results](#reporting_results)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -70,8 +73,8 @@ request body:
     "host_status_control": false,
     "join_in_play": false,
     "leave_in_play": false,
-    "max_players": 2,
-    "min_players": 4,
+    "min_players": 2,
+    "max_players": 4,
     "non_host_status_control": false,
     "results_trust": "none"
   },
@@ -93,7 +96,7 @@ response:
 
 ```javascript
 {
-    "id": 4,
+    "id": 5,
     "activity_id": 1,
     "event_id": null,
     "challenge_activity_id": null,
@@ -105,8 +108,8 @@ response:
         "join_in_play": false,
         "leave_in_play": false,
         "boot_in_play": false,
-        "min_players": 4,
-        "max_players": 2,
+        "min_players": 2,
+        "max_players": 4,
         "results_trust": "none",
         "custom_launch_address": null,
         "host_status_control": false,
@@ -158,7 +161,7 @@ response:
 {
     "content": [
         {
-            "id": 4,
+            "id": 5,
             "activity_id": 1,
             "event_id": null,
             "challenge_activity_id": null,
@@ -225,7 +228,7 @@ A user, "redwidgetuser2" in this case, chooses to join the game. If adding onese
 
 [API Documentation](Activities/addUser)
 
-`POST [YOUR_URL]/activity-occurrences/4/users`
+`POST [YOUR_URL]/activity-occurrences/5/users`
 
 response:
 
@@ -242,5 +245,118 @@ response:
     "status": "present",
     "host": false,
     "metric": null
+}
+```
+
+### <a name="setting_player_status"></a>Setting Player Status
+
+The player reviews the settings and if they approve makes a call to indicate they are ready to play.
+
+[API Documentation](Activities/setUserStatus)
+
+`PUT [YOUR_URL]/activity-occurrences/5/users/me/status`
+
+request body:
+
+```javascript
+"ready"
+```
+
+response:
+
+```javascript
+{
+    "id": 6,
+    "user": {
+        "id": 4,
+        "display_name": "Red Widget User 2",
+        "avatar_url": null,
+        "username": "redwidgetuser2"
+    },
+    "joined_date": 1519318791,
+    "left_date": null,
+    "status": "ready",
+    "host": false,
+    "metric": null
+}
+```
+
+### <a name="setting_occurrence_status"></a>Setting Occurrence Status
+
+The host player, "redwidgetuser1" again, decides it's time to play and sets the occurrence status to LAUNCHING. The players would see that the status has changed and connect to the server. The server would then use this endpoint to set the status to PLAYING once all players have connected (or ABANDONED if too few players actually connect, etc).
+
+[API Documentation](Activities/updateActivityOccurrenceStatus)
+
+`PUT [YOUR_URL]/activity-occurrences/5/status`
+
+request body:
+
+```javascript
+{
+    "value": "LAUNCHING"
+}
+```
+
+### <a name="reporting_results"></a>Reporting Results
+
+When the game is over, the server calls to end the occurrence and report player scores.
+
+[API Documentation](Activities/setActivityOccurrenceResults)
+
+`POST [YOUR_URL]/activity-occurrences/5/results`
+
+request body:
+
+```javascript
+{
+  "users": [
+    {
+      "score": 10,
+      "user_id": 3
+    },
+    {
+      "score": 11,
+      "user_id": 4
+    }
+  ]
+}
+```
+
+response:
+
+```javascript
+{
+    "users": [
+        {
+            "rank": 2,
+            "user": {
+                "id": 3,
+                "display_name": "Red Widget User 1",
+                "avatar_url": null,
+                "username": "redwidgetuser1"
+            },
+            "score": 10,
+            "updated_date": 1519333078,
+            "item_rewards": null,
+            "currency_rewards": null,
+            "tags": null,
+            "ties": 1
+        },
+        {
+            "rank": 1,
+            "user": {
+                "id": 4,
+                "display_name": "Red Widget User 2",
+                "avatar_url": null,
+                "username": "redwidgetuser2"
+            },
+            "score": 11,
+            "updated_date": 1519333078,
+            "item_rewards": null,
+            "currency_rewards": null,
+            "tags": null,
+            "ties": 1
+        }
+    ]
 }
 ```
