@@ -28,6 +28,7 @@ Activity Occurrences are instances of a group of users participating in an [Acti
   * [Activity Occurrence Breakdown](#activity_occurrence_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating an occurrence](#creating_an_occurrence)
+  * [Joining an occurrence](#joining_an_occurrence)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -39,18 +40,19 @@ The general flow of the start of a game that is user lead (as opposed to managed
 
 The actual play of a game is then handled differently depending on the design of the game. Various core settings on the activity can allow or disallow the various aspects of the following example flows to prevent users from playing in unintended ways.
 * Trusted game server
-  * The players all connect to a trusted game server which sets the game status to PLAYING once they are present.
-  * Failure to connect and other cases are handled by the server as desired.
-  * At the end of the game the trusted server reports the game results.
 * Player host
-  * The host set the "custom_launch_address" on the occurrence to their own ip.
-  * The players all connect to the host, who verifies their identity
-  * which sets the game status to PLAYING once they are present.
+* Peer-to-Peer
+* Dedicated untrusted servers
 
+At the end of the game results are reported. This creates a [Leaderboard](https://github.com/knetikcloud/knetikcloud/wiki/Leaderboard-Service) for the occurrence, sets the occurrence status to FINISHED, and gives out rewards if configured.
 
 ## <a name="basic_examples"></a>Basic Examples
 
+We will be creating an occurrence as the user "redwidgetuser1", then joining it as "redwidgetuser2", accepting the settings, and launching the game. An authenticated game server will then begin the game and later report the results. This covers a basic flow for a common approach.
+
 ### <a name="creating_an_occurrence"></a>Creating an Occurrence
+
+The host player, "redwidgetuser1" in this case, makes the call to create the occurrence and is automatically added as a player.
 
 [API Documentation](Activities/createActivityOccurrence)
 
@@ -60,7 +62,29 @@ request body:
 
 ```javascript
 {
-  EXAMPLE REQUEST
+  "activity_id": 1,
+  "core_settings": {
+    "boot_in_play": false,
+    "custom_launch_address": null,
+    "host_status_control": false,
+    "join_in_play": false,
+    "leave_in_play": false,
+    "max_players": 2,
+    "min_players": 4,
+    "non_host_status_control": false,
+    "results_trust": "none"
+  },
+  "host": null,
+  "settings": [
+    {
+      "key": "difficulty",
+      "value": "easy"
+    }
+  ],
+  "simulated": false,
+  "status": "OPEN",
+  "users": [
+  ]
 }
 ```
 
@@ -68,6 +92,154 @@ response:
 
 ```javascript
 {
-    EXAMPLE RESPONSE
+    "id": 4,
+    "activity_id": 1,
+    "event_id": null,
+    "challenge_activity_id": null,
+    "created_date": 1519316384,
+    "start_date": null,
+    "updated_date": 1519316384,
+    "status": "OPEN",
+    "core_settings": {
+        "join_in_play": false,
+        "leave_in_play": false,
+        "boot_in_play": false,
+        "min_players": 4,
+        "max_players": 2,
+        "results_trust": "none",
+        "custom_launch_address": null,
+        "host_status_control": false,
+        "non_host_status_control": false
+    },
+    "settings": [
+        {
+            "key": "difficulty",
+            "key_name": "Difficulty Level",
+            "value": "easy",
+            "value_name": "easy"
+        }
+    ],
+    "reward_status": "pending",
+    "users": [
+        {
+            "id": 3,
+            "user": {
+                "id": 3,
+                "display_name": "Red Widget User 1",
+                "avatar_url": null,
+                "username": "redwidgetuser1"
+            },
+            "joined_date": 1519316384,
+            "left_date": null,
+            "status": "present",
+            "host": true,
+            "metric": null
+        }
+    ],
+    "entitlement": null,
+    "simulated": false,
+    "bans": [],
+    "host": null
+}
+```
+
+### <a name="listing_occurrence"></a>Listing Occurrences
+
+Users can then list the open games for the activity to find one to join.
+
+[API Documentation](Activities/listActivityOccurrences)
+
+`GET [YOUR_URL]/activity-occurrences?filter_activity=1&filter_status=OPEN&size=10&page=1`
+
+response:
+
+```javascript
+{
+    "content": [
+        {
+            "id": 4,
+            "activity_id": 1,
+            "event_id": null,
+            "challenge_activity_id": null,
+            "created_date": 1519316442,
+            "start_date": null,
+            "updated_date": 1519316442,
+            "status": "OPEN",
+            "core_settings": {
+                "join_in_play": false,
+                "leave_in_play": false,
+                "boot_in_play": false,
+                "min_players": 4,
+                "max_players": 2,
+                "results_trust": "none",
+                "custom_launch_address": null,
+                "host_status_control": false,
+                "non_host_status_control": false
+            },
+            "settings": [
+                {
+                    "key": "difficulty",
+                    "key_name": "Difficulty Level",
+                    "value": "easy",
+                    "value_name": "easy"
+                }
+            ],
+            "reward_status": "pending",
+            "users": [
+                {
+                    "id": 4,
+                    "user": {
+                        "id": 3,
+                        "display_name": "Red Widget User 1",
+                        "avatar_url": null,
+                        "username": "redwidgetuser1"
+                    },
+                    "joined_date": 1519316442,
+                    "left_date": null,
+                    "status": "present",
+                    "host": true,
+                    "metric": null
+                }
+            ],
+            "entitlement": null,
+            "simulated": false,
+            "bans": [],
+            "host": null
+        }
+    ],
+    "last": true,
+    "total_elements": 1,
+    "total_pages": 1,
+    "sort": null,
+    "first": true,
+    "number_of_elements": 1,
+    "size": 10,
+    "number": 0
+}
+```
+
+### <a name="joining_an_occurrence"></a>Joining an Occurrence
+
+A user, "redwidgetuser2" in this case, chooses to join the game. If adding oneself (ACTIVITIES_ADMIN permission required to add others) the request body is optional.
+
+[API Documentation](Activities/addUser)
+
+`POST [YOUR_URL]/activity-occurrences/4/users`
+
+response:
+
+```javascript
+{
+    "user": {
+        "id": 4,
+        "display_name": "Red Widget User 2",
+        "avatar_url": null,
+        "username": "redwidgetuser2"
+    },
+    "joined_date": 1519318791,
+    "left_date": null,
+    "status": "present",
+    "host": false,
+    "metric": null
 }
 ```
