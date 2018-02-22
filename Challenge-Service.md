@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-The Challenge Service is a collection of [activities](https://github.com/knetikcloud/knetikcloud/wiki/Activity-Service) and define the rewards and leaderboard strategy when completing the activities.
+The Challenge Service is a collection of [activities](https://github.com/knetikcloud/knetikcloud/wiki/Activity-Service) and define a global reward set and leaderboard strategy for all activities in a challenge.
 
 <blockquote>
 
@@ -33,7 +33,7 @@ The Challenge Service is a collection of [activities](https://github.com/knetikc
 
 ### <a name="challenge_breakdown"></a>Challenge Breakdown
 
-A challenge defines the rewards and leaderboard strategy for activities.  
+A challenge defines the rewards and leaderboard strategy for activities.  Note that your challenges must be in a [campaign](https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service) to run.  
 
 The challenge model and endpoints for challenge retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Campaigns_Challenges).
 
