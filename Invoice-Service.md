@@ -36,6 +36,8 @@ An invoice is a list of items selected, with a statement of the sum due for thes
 
 The invoice model and endpoints for invoice retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Invoices).
 
+You can also perform basic invoice management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Store > Orders.
+
 ## <a name="basic_examples"></a>Basic Examples
 
 ### <a name="creating_an_invoice"></a>Creating an Invoice
