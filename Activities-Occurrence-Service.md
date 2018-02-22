@@ -144,7 +144,7 @@ response:
 }
 ```
 
-### <a name="listing_occurrence"></a>Listing Occurrences
+### <a name="listing_occurrences"></a>Listing Occurrences
 
 Users can then list the open games for the activity to find one to join.
 
