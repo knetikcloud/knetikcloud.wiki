@@ -9,7 +9,7 @@
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
 
-The Campaign Service is a collection of [challenges](https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service) with optional overriding properties.
+The Campaign Service is a collection of [challenges](https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service) with its own leaderboard.
 
 <blockquote>
 
@@ -33,7 +33,7 @@ The Campaign Service is a collection of [challenges](https://github.com/knetikcl
 
 ### <a name="campaign_breakdown"></a>Campaign Breakdown
 
-By grouping your challenges into a campaign, you can easily change their reward set and leaderboard strategy with a quick status change.  Note that your challenges must be in a campaign to run.
+By grouping your challenges into a campaign, you can have a global leaderboard strategy and reward set.  Note that your challenges must be in a campaign to run.
 
 The campaign model and endpoints for campaign retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Campaigns).
 
