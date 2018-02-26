@@ -1,1 +1,13 @@
-dwed
+Although KnetikCloud tries to provide a number of default fields for resources that we deem interesting, we certainly cannot cover all the needs of all applications. Most clients will want to store resource metadata specific to their context. We provide a powerful framework to allow you to define such data and build dynamic forms on the client through the use of additional properties.
+
+## Additional Property Types
+* **Files**: A generic type to indicate a property is a file asset so it can be displayed accordingly by the client. It includes common file properties such as size and type.
+  * **Images**: simply specifies that the property should be displayed as an image
+  * **Videos**: simply specifies that the property should be displayed as an image
+  * **Audio**: simply specifies that the property should be displayed as an image
+  * **Files Group**: a list of files that are logically related to each other such as multiple resolution for an image
+* **Text**: A loose text field that can be used to store anything from a simple word to a structured document. Although we don't recommend using this type to store large values, it can be leverage to store JSON data with a small number of keys
+  * **Formatted Text**: A subtype of text that simply marks the value as being formatted. This property doesn't enforce any formatting, it merely gives an indication to the client on how to display the text properly, for example in a WISYWIG editor.
+* **Numbers**
+* **Booleans**
+* **Dates**: Enforces the value of the property to be a Unix Timestamp. useful to display the property as a calendar.
