@@ -8,6 +8,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
   * [Date Property Format](#date_property_format)
   * [Double Property Format](#double_property_format)
   * [Integer Property Format](#integer_property_format)
+  * [Map Property Format](#map_property_format)
   * [Long Property Format](#long_property_format)
   * [Text Property Format](#text_property_format)
 
@@ -71,6 +72,26 @@ The date property will expect epoch times.
     		"type": "integer",
     		"value": 4
     	}
+    }
+```
+
+### <a name="map_property_format"></a>Map Property Format
+
+```javascript
+"additional_properties": {
+        "customValue": {
+            "type": "map",
+            "map": {
+                "customInnerValue1": {
+                    "type": "text",
+                    "value": "test 1"
+                },
+                "customInnerValue2": {
+                    "type": "text",
+                    "value": "test 2"
+                }
+            }
+        }
     }
 ```
 
