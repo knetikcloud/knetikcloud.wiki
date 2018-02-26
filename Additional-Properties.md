@@ -4,7 +4,8 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 * [General Walkthrough](#general_walkthrough)
   * [Activity Breakdown](#additional_property_breakdown)
 * [Basic Examples](#basic_examples)
-  * [Creating a text property](#creating_a_text_property)
+  * [Text Property Format](#text_property_format)
+  * [Integer Property Format](#integer_property_format)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -23,7 +24,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ## <a name="basic_examples"></a>Basic Examples
 
-### <a name="creating_a_text_property"></a>Creating a Text Property
+### <a name="text_property_format"></a>Text Property Format
 
 ```javascript
 "additional_properties": {
@@ -31,6 +32,19 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
     		"type": "text",
     		"value": "This is my custom text value."
     	}
-}
+    }
 ```
+
+### <a name="integer_property_format"></a>Integer Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "integer",
+    		"value": 4
+    	}
+    }
+```
+
+
 
