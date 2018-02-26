@@ -7,6 +7,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
   * [Boolean Property Format](#boolean_property_format)
   * [Date Property Format](#date_property_format)
   * [Double Property Format](#double_property_format)
+  * [Image Property Format](#image_property_format)
   * [Integer Property Format](#integer_property_format)
   * [List Property Format](#list_property_format)
   * [Map Property Format](#map_property_format)
@@ -62,6 +63,19 @@ The date property will expect unix timestamps.
     		"type": "double",
     		"value": 4.123
     	}
+    }
+```
+
+### <a name="image_property_format"></a>Image Property Format
+
+```javascript
+"additional_properties": {
+        "customValue": {
+            "type": "image",
+            "file_type": "png",
+            "description": "Google's logo",
+            "url": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+        }
     }
 ```
 
