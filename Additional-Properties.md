@@ -5,8 +5,10 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
   * [Activity Breakdown](#additional_property_breakdown)
 * [Basic Examples](#basic_examples)
   * [Boolean Property Format](#boolean_property_format)
+  * [Date Property Format](#date_property_format)
   * [Double Property Format](#double_property_format)
   * [Integer Property Format](#integer_property_format)
+  * [Long Property Format](#long_property_format)
   * [Text Property Format](#text_property_format)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
@@ -37,13 +39,15 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
     }
 ```
 
-### <a name="boolean_property_format"></a>Boolean Property Format
+### <a name="date_property_format"></a>Date Property Format
+
+The date property will expect epoch times.
 
 ```javascript
 "additional_properties": {
     	"customValue": {
-    		"type": "boolean",
-    		"value": false
+    		"type": "date",
+    		"value": 1519663660
     	}
     }
 ```
@@ -55,6 +59,28 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
     	"customValue": {
     		"type": "double",
     		"value": 4.123
+    	}
+    }
+```
+
+### <a name="integer_property_format"></a>Integer Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "integer",
+    		"value": 4
+    	}
+    }
+```
+
+### <a name="long_property_format"></a>Long Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "long",
+    		"value": 4837584385937
     	}
     }
 ```
