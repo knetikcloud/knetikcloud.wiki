@@ -2,7 +2,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ## Table of Contents 
 * [General Walkthrough](#general_walkthrough)
-  * [Activity Breakdown](#additional_property_breakdown)
+  * [Additional Property Breakdown](#additional_property_breakdown)
 * [Basic Examples](#basic_examples)
   * [Boolean Property Format](#boolean_property_format)
   * [Date Property Format](#date_property_format)
@@ -18,16 +18,15 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ### <a name="additional_property_breakdown"></a>Additional Property Breakdown
 
-* **Files**: A generic type to indicate a property is a file asset so it can be displayed accordingly by the client. It includes common file properties such as size and type.
-  * **Images**: simply specifies that the property should be displayed as an image
-  * **Videos**: simply specifies that the property should be displayed as an image
-  * **Audio**: simply specifies that the property should be displayed as an image
-  * **Files Group**: a list of files that are logically related to each other such as multiple resolution for an image
-* **Text**: A loose text field that can be used to store anything from a simple word to a structured document. Although we don't recommend using this type to store large values, it can be leverage to store JSON data with a small number of keys
-  * **Formatted Text**: A subtype of text that simply marks the value as being formatted. This property doesn't enforce any formatting, it merely gives an indication to the client on how to display the text properly, for example in a WISYWIG editor.
-* **Numbers**
-* **Booleans**
-* **Dates**: Enforces the value of the property to be a Unix Timestamp. useful to display the property as a calendar.
+Additional properties let you add extra fields to a resource with some basic validation based on the type of resource you are entering.
+ * **Boolean** - Yes or no, on or off.  For our purposes, **true** or **false**
+ * **Date** - A unix timestamp.  Ex: 2018-02-26 : 17:26:57 would be entered as **1519666017**.  If wanting to enter a date before 1970, we suggest using a text property instead. 
+ * **Double** - A decimal number with extremely high min and max limits.  Ex: **3.14159**
+ * **Integer** - A whole number between -2147483647 and 2147483647.  Ex: **12345**
+ * **Long** - A whole number between -9223372036854775807 and 9223372036854775807 .  Ex: **4325732573020**.  Note that if you enter a number larger or smaller than this range, it will wrap around.
+ * **Text** - A character string.  Ex: **"Hello world!"**
+
+For more additional properties not covered here, please see the [full list](https://sandbox.knetikcloud.com/api.html?ref=Templates_Properties/getTemplatePropertyTypes).
 
 ## <a name="basic_examples"></a>Basic Examples
 
@@ -43,8 +42,6 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 ```
 
 ### <a name="date_property_format"></a>Date Property Format
-
-The date property will expect unix timestamps.
 
 ```javascript
 "additional_properties": {
