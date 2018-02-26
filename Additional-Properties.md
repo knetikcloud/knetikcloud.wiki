@@ -27,7 +27,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ```javascript
 "additional_properties": {
-"customText": {
+        "customText": {
     		"type": "text",
     		"value": "This is my custom text value."
     	}
