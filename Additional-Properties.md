@@ -8,6 +8,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
   * [Date Property Format](#date_property_format)
   * [Double Property Format](#double_property_format)
   * [Integer Property Format](#integer_property_format)
+  * [List Property Format](#list_property_format)
   * [Map Property Format](#map_property_format)
   * [Long Property Format](#long_property_format)
   * [Text Property Format](#text_property_format)
@@ -42,7 +43,7 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ### <a name="date_property_format"></a>Date Property Format
 
-The date property will expect epoch times.
+The date property will expect unix timestamps.
 
 ```javascript
 "additional_properties": {
@@ -71,6 +72,27 @@ The date property will expect epoch times.
     	"customValue": {
     		"type": "integer",
     		"value": 4
+    	}
+    }
+```
+
+### <a name="list_property_format"></a>List Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "list",
+    		"values": [{
+                    "type": "text",
+                    "value": "test 1"
+                },{
+                    "type": "text",
+                    "value": "test 2"
+                },{
+                    "type": "integer",
+                    "value": 4
+                }
+            ]
     	}
     }
 ```
