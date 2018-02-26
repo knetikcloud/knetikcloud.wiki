@@ -4,8 +4,10 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 * [General Walkthrough](#general_walkthrough)
   * [Activity Breakdown](#additional_property_breakdown)
 * [Basic Examples](#basic_examples)
-  * [Text Property Format](#text_property_format)
+  * [Boolean Property Format](#boolean_property_format)
+  * [Double Property Format](#double_property_format)
   * [Integer Property Format](#integer_property_format)
+  * [Text Property Format](#text_property_format)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -24,6 +26,39 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
 
 ## <a name="basic_examples"></a>Basic Examples
 
+### <a name="boolean_property_format"></a>Boolean Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "boolean",
+    		"value": false
+    	}
+    }
+```
+
+### <a name="boolean_property_format"></a>Boolean Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "boolean",
+    		"value": false
+    	}
+    }
+```
+
+### <a name="double_property_format"></a>Double Property Format
+
+```javascript
+"additional_properties": {
+    	"customValue": {
+    		"type": "double",
+    		"value": 4.123
+    	}
+    }
+```
+
 ### <a name="text_property_format"></a>Text Property Format
 
 ```javascript
@@ -31,17 +66,6 @@ Although KnetikCloud tries to provide a number of default fields for resources, 
         "customValue": {
     		"type": "text",
     		"value": "This is my custom text value."
-    	}
-    }
-```
-
-### <a name="integer_property_format"></a>Integer Property Format
-
-```javascript
-"additional_properties": {
-    	"customValue": {
-    		"type": "integer",
-    		"value": 4
     	}
     }
 ```
