@@ -4,13 +4,21 @@ Most KnetikCloud endpoints require authentication to protect sensitive informati
 
 Security at the transport layer is provided by Oauth 2.0 with the following grant types:
 
-**Password grant:** Used for user authentication, usually from an unsecured web or mobile client when a fully authenticated user account is required to perform actions.
+**Password grant:** Used for user authentication, usually from an unsecured web or mobile client when a fully authenticated user account is required to perform actions.  
 
-`POST /oauth/token?grant_type=password&client_id=knetik&username=jdoe&password=68a4sd3sd`
+`POST /oauth/token`
+
+content-type: `application/x-www-form-urlencoded` 
+
+request body: `grant_type=password&client_id=knetik&username=jdoe&password=68a4sd3sd`
 
 **Client credentials grant:** Used for server authentication or secured clients when then secret key cannot be discovered. This kind of grant is typically used for administrative tasks on the application itself or to access other user's account information. 
 
-`POST /oauth/token grant_type=client_credentials&client_id=knetik&client_secret=1s31dfas65d4f3sa651c3s54f`
+`POST /oauth/token`
+
+content-type: `application/x-www-form-urlencoded` 
+
+request body: `grant_type=client_credentials&client_id=knetik&client_secret=1s31dfas65d4f3sa651c3s54f`
 
 The endpoint will return a response containing the authentication token as follows:
 
@@ -28,6 +36,7 @@ The endpoint will return a response containing the authentication token as follo
 Use the token obtained in the previous step in subsequent request headers to authenticate (see below).
 
 `Authorization Bearer 25a0659c-6f4a-40bd-950e-0ba4af7acf0f`
+`Content-Type: application/json`
 
 <blockquote>
 
