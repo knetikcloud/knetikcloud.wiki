@@ -7,6 +7,7 @@
 * Beginner Setup
   * [Tools](https://github.com/knetikcloud/knetikcloud/wiki/Tools)
   * [Authentication](https://github.com/knetikcloud/knetikcloud/wiki/Authentication)
+  * [Basic CRUD](https://github.com/knetikcloud/knetikcloud/wiki/CRUD)
   * [Additional Properties](https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties)
   * Templates
 <details>
