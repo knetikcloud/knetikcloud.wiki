@@ -33,7 +33,7 @@
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Category-Service">Categories</a></li>
 <li>Chat</li>
-<li>Configs</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Config-Service">Configs</a></li>
 <li>Content</li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Article-Service">Articles</a></li>
