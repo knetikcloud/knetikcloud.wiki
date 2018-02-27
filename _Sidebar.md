@@ -51,7 +51,7 @@
 <li>Metrics</li>
 <li>Trivia</li>
 </ul>
-<li>Invoices</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service">Invoices</a></li>
 <li>Locations</li>
 <li>Logs</li>
 <li>Media</li>
