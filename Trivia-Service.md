@@ -19,7 +19,7 @@ Store trivia questions and answers.
 
 **Supported Features:** [Additional Properties][additional_properties], [Templates][templates]
 
-**Prerequisites:** [Category Service](https://github.com/knetikcloud/knetikcloud/wiki/Category-Service)
+**Prerequisites:** [Categories](https://github.com/knetikcloud/knetikcloud/wiki/Category-Service)
 
 </blockquote>
 
