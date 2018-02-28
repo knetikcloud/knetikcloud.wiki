@@ -50,7 +50,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Leaderboard-Service">Leaderboards</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Leveling-Service">Leveling</a></li>
 <li>Metrics</li>
-<li>Trivia</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Trivia-Service">Trivia</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service">Invoices</a></li>
 <li>Locations</li>
