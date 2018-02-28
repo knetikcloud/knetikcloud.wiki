@@ -28,6 +28,7 @@ Store trivia questions and answers.
   * [Question Breakdown](#question_breakdown)
 * [Basic Examples](#basic_examples)
   * [Creating a question](#creating_a_question)
+  * [Bulk Import](#bulk_import)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -135,3 +136,7 @@ response:
 ```
 
 Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Gamification_Trivia).
+
+### <a name="bulk_import"></a>Bulk Import
+
+Through the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Trivia > Import one can upload a CSV file with a batch of trivia questions that share a category. Once uploaded, the questions will be added to the existing list. If the CSV file is improperly formatted, an error will be displayed. See the template or example cvs files provided when you click "Upload Batch" to get started, as the columns listed at the top are required to be there.
