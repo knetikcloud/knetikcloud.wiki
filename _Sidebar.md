@@ -111,7 +111,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Coupon-Service">Coupons</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Sale-Service">Sales</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Shipping-Service">Shipping</a></li>
-<li>Shopping Carts</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Shopping-Cart-Service">Shopping Carts</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Subscription-(Store)-Service">Subscriptions</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service">Vendors</a></li>
 </ul>
