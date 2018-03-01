@@ -76,7 +76,7 @@ response:
 
 Next, we need to add grant_types to our client.  We will give it **client_credentials** and **refresh_token**.
 
-[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Auth_Clients/createClient)
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Auth_Clients/setClientGrantTypes)
 
 `PUT [YOUR_URL]/auth/clients/red_widget/grant-types`
 
