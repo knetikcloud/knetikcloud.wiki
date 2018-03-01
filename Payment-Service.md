@@ -50,15 +50,15 @@ Once a user has an invoice, they can pay for it using the provider(s) that you h
 
 If payment succeeds, invoice status will be changed to "paid" and if it fails to "payment failed". These status changes may be delayed depending on the payment provider, so a successful call may still later result in a failed payment. The [Rule Engine](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine) can be used to take action when the status changes. See [Fulfillment](https://github.com/knetikcloud/knetikcloud/wiki/Fulfillment) for details on what happens after a successful payment.
 
-There are 3 main ways to handle payment.
+There are 4 main ways to handle payment.
 
 1. One-off Payment. Details for how to make such a payment is handled by the provider-specific documentation sections. In general one either calls a provider-specific endpoint to begin the process or (with admin privilege) sets the invoice status to "processing". Then the user is prompted for payment info either by a form that submits to the provider or by redirection to the provider's system. After manual completion of that process, a second call to a provider specific endpoint may be needed to finalize the payment.
 
 2. Saved Payment Method. The user can enter payment info or an external payment account and link it for easy re-use. Payments from the user's [Wallet](https://github.com/knetikcloud/knetikcloud/wiki/Wallet-Service) are also handled in this way as a default method available to all. The payment method model and endpoints for retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Payments). Please see the provider specific section for how to store the method as specific requirements differ, and some have an endpoint that handles the details for you. You can also perform payment method management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Users > Users in the "Payment Methods" section of each user.
 
-3. Authorize and Capture. In this flow one sets up an invoice and authorizes payment with the provider and later captures the payment to finish the process. This allows for a delay between verifying the payment is good and actually going through with it. Note that not all providers support the authorize/capture flow; Please see specific providers for details.
+3. Authorize and Capture. In this flow one sets up an invoice and authorizes payment with the provider and later captures the payment to finish the process. This allows for a delay between verifying the payment is good and actually going through with it. Note that not all providers support the authorize/capture flow; Please see specific providers for details. Note that if the invoice is in the "new" status when authorized, then the status will become "pending_approval" (see #4 below).
 
-If the [Vendor](https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service) for the invoice has enabled manual_approval, then direct payment will be blocked and an authorize must be done instead. If the invoice is in the "new" status when authorized, then the status will become "pending_approval". At this point an admin must manually approve the invoice by setting the status to "approved" (or "canceled" if unacceptable), typically via the Admin Panel. A default [Rule](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules) "Capture Payment When Approved" will automatically then trigger the capture to complete payment.
+4. Manual Approval. This is more of an extension or specific case for authorize and capture. If the [Vendor](https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service) for the invoice has enabled manual_approval, then direct payment will be blocked and an authorize must be done instead.  Once the authorization is made and the invoice is in the "pending_approval" status, an admin must manually approve the invoice by setting the status to "approved" (or "canceled" if unacceptable), typically via the Admin Panel. A default [Rule](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Rules) "Capture Payment When Approved" will automatically then trigger the capture to complete payment.
 
 ## <a name="basic_examples"></a>Basic Examples
 
@@ -166,7 +166,7 @@ response:
 
 ### <a name="capturing_payment"></a>Capturing payment
 
-Payment can then be captured by POST (or the admin approval flow described above). No body is needed for the request, nor returned for a successful result.
+Payment can then be captured by a call with PAYMENTS_ADMIN permission (or the admin approval flow described above). No body is needed for the request, nor returned for a successful result.
 
 [API Documentation](Payments/paymentCapture)
 
