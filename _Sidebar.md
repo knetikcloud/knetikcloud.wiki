@@ -17,8 +17,6 @@
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Service">Activity Definition</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service">Activity Occurrence</a></li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Lobby-Flow">Game Startup - Lobby Flow</a></li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Invite-Flow">Game Startup - Invite Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Server-Flow">Trusted Server Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow">Host Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow">Dedicated Server Flow</a></li>
