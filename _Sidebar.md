@@ -67,7 +67,7 @@
 </ul>
 <li>Notifications</li>
 <li>Objects</li>
-<li>Payments</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
 <li>Apple</li>
 <li>FattMerchant</li>
