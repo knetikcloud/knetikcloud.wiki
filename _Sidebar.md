@@ -9,7 +9,7 @@
   * [Authentication](https://github.com/knetikcloud/knetikcloud/wiki/Authentication)
   * [Basic CRUD](https://github.com/knetikcloud/knetikcloud/wiki/CRUD)
   * [Additional Properties](https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties)
-  * Templates
+  * [Templates](https://github.com/knetikcloud/knetikcloud/wiki/Templates)
 <details>
 <summary>Services</summary>
 <ul>
@@ -105,7 +105,7 @@
 <li>Facebook</li>
 <li>Google</li>
 </ul>
-<li>Store</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Store-Service">Store</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Bundle-Service">Bundles</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Coupon-Service">Coupons</a></li>
