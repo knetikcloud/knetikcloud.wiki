@@ -1,13 +1,3 @@
-<!---
-This is a template for service pages. Be sure to replace the following placeholders:
-payment
-Payments
-Payment
-payment
-Payments/getPaymentMethods
-Users > Users
-
--->
 <!---Page Links--->
 [base_url]: https://sandbox.knetikcloud.com
 [base_uri]: https://sandbox.knetikcloud.com/payment
