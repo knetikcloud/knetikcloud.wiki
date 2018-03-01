@@ -5,10 +5,6 @@ Activities are things that users can do together, most often Games. Admins defin
   * An Activity defines a thing, such as a game, that users can do.
 * [Activity Occurrence](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service)
   * When users get together to play in an activity.
-* [Game Startup - Lobby Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Lobby-Flow)
-  * Example setup for hosts creating games and players joining.
-* [Game Startup - Invite Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Invite-Flow)
-  * Example setup for hosts inviting players to a private game.
 * [Trusted Server Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Server-Flow)
   * Example setup for games played on a trusted server.
 * [Host Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow)
