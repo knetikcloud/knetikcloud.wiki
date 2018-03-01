@@ -42,11 +42,7 @@ When users get together to play in an activity, this is an "Activity Occurrence"
 
 The general flow of the start of a game that is user lead (as opposed to managed by a trusted system with ACTIVITIES_ADMIN) is that the host creates an occurrence, sets the settings and sets the status to OPEN (can be done all in the initial call). Users find the occurrence on a list and join it. Those users confirm they are ok with the settings and set their status to "ready". If the settings are changed, the statuses revert allowing the players to see the change and re-accept it. The host sets the occurrence status to LAUNCHING to begin the game, either notifying players via websockets or allowing players to occasionally get the occurrence to check if the status has changed. This flow can be altered or shortened to cover additional cases like Play-by-Email, private games, play and send a challenge, and more.
 
-The actual play of a game is then handled differently depending on the design of the game. Various core settings on the activity can allow or disallow the various aspects of the following example flows to prevent users from playing in unintended ways.
-* Trusted game server
-* Player host
-* Peer-to-Peer
-* Dedicated untrusted servers
+The actual play of a game is then handled differently depending on the design of the game. Various core settings on the activity can allow or disallow the various aspects of the following example flows to prevent users from playing in unintended ways. See the list [Here](https://github.com/knetikcloud/knetikcloud/wiki/Activities).
 
 At the end of the game results are reported. This creates a [Leaderboard](https://github.com/knetikcloud/knetikcloud/wiki/Leaderboard-Service) for the occurrence, sets the occurrence status to FINISHED, and gives out rewards if configured.
 
