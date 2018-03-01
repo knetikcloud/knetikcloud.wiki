@@ -17,12 +17,12 @@
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Service">Activity Definition</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service">Activity Occurrence</a></li>
-<li>[Game Startup - Lobby Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Lobby-Flow)</li>
-<li>[Game Startup - Invite Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Invite-Flow)</li>
-<li>[Trusted Server Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Server-Flow)</li>
-<li>[Host Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow)</li>
-<li>[Dedicated Server Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow)</li>
-<li>[Play by Email Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow)</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Lobby-Flow">Game Startup - Lobby Flow</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Invite-Flow">Game Startup - Invite Flow</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Server-Flow">Trusted Server Flow</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow">Host Flow</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow">Dedicated Server Flow</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow">Play by Email Flow</a></li>
 </ul>
 <li>AWS S3</li>
 <li>Authentication</li>
