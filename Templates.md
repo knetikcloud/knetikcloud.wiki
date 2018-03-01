@@ -191,8 +191,8 @@ request body:
 {
 	"template": "5a9799ae6840697b84e73d46",
 	"additional_properties": {},
-	"unique_name": "test1",
-	"name": "test1",
+	"unique_name": "orange_team",
+	"name": "Orange Team",
 	"status": "open"
 }
 ```
