@@ -33,6 +33,10 @@ We will be creating an occurrence as the user "redwidgetuser1", then finding it 
   * host_status_control: false. This will prevent the host from changing the game status after it launches.
   * host_option: "player". This will allow users to start their own games as host, but require them to also be a participant in the game.
 
+### <a name="flow_diagram"></a>Flow Diagram
+
+![Activity Trusted Server Flow](https://github.com/knetikcloud/knetikcloud/blob/master/images/activities/Activity-Trusted-Server-Flow.png?raw=true)
+
 ## <a name="example_calls"></a>Example Calls
 
 The following calls simulate the flow described above. Each could be called in sequence as described, though some might be called multiple times in practice if more than 1 player joins the game or settings are changed repeatedly, etc.
