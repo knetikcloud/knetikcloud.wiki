@@ -78,7 +78,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Google-Payment-Service">Google</a></li>
 <li>Optimal</li>
 <li>PayPal Classic</li>
-<li>Stripe</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Stripe-Payments">Stripe</a></li>
 <li>Transactions</li>
 <li>Wallets</li>
 <li>Xsolla</li>
