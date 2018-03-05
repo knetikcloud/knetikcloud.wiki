@@ -31,7 +31,7 @@ Process payments made through Google In-App Purchase.
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
-### <a name="google payment_breakdown"></a>Google Payment Breakdown
+### <a name="google_payment_breakdown"></a>Google Payment Breakdown
 
 Users can pay for [Invoices](https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service) in the system using Google In-App Purchase when on Android. First set up your account with google and set the KnetikCloud [Config](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service) "payments.Google.public_key" to the public key you have for google.
 
@@ -41,7 +41,7 @@ Google payments cannot be stored as saved payment methods, nor follow the author
 
 ## <a name="basic_examples"></a>Basic Examples
 
-### <a name="creating_a_google payment"></a>Creating a Google Payment
+### <a name="creating_a_google_payment"></a>Creating a Google Payment
 
 [API Documentation](Payments_Google/handleGooglePayment)
 
