@@ -80,7 +80,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/PayPal-Classic-Payments">PayPal Classic</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Stripe-Payments">Stripe</a></li>
 <li>Transactions</li>
-<li>Wallets</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Wallet-Service">Wallets</a></li>
 <li>Xsolla</li>
 </ul>
 <li>Reporting</li>
