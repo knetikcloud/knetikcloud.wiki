@@ -35,9 +35,9 @@ To make a single one-time payment with Stripe, first create an [Invoice](https:/
 
 Once you have obtained a payment token for Step 2 "Creating a charge to complete the payment", simply send it to KnetikCloud. If an immediate failure is detected, an http error will be returned with details in the body and the invoice status will be updated to "payment failed". Otherwise, the results of the payment may be delayed depending on Stripe and the card issuer/bank/etc. Once a result is provided by the webhook from Stripe, the invoice will be updated to either "paid" or "payment failed".
 
-[API Documentation](Payments_Stripe/payStripeInvoice)
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Payments_Stripe/payStripeInvoice)
 
-`POST [YOUR_URL]//payment/provider/stripe/payments`
+`POST [YOUR_URL]/payment/provider/stripe/payments`
 
 request body:
 
@@ -56,7 +56,7 @@ Once you have obtained a payment token for Step 2 "Creating a charge to complete
 
 The request includes "detail" fields to add information to the stored payment method. KnetikCloud should not be used to store the full card information, but the optional fields allow for you to identify the card to the user, in case they have forgotten which is which.
 
-[API Documentation](Payments_Stripe/createStripePaymentMethod)
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Payments_Stripe/createStripePaymentMethod)
 
 `POST [YOUR_URL]/payment/provider/stripe/payment-methods`
 
