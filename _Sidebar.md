@@ -73,7 +73,7 @@
 <li>Objects</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
-<li>Apple</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Apple-Payment-Service">Apple</a></li>
 <li>FattMerchant</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Google-Payment-Service">Google</a></li>
 <li>Optimal</li>
