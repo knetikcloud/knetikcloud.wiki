@@ -88,7 +88,6 @@ request body:
 
 ```javascript
 {
-  "user_id": 4,
   "return_url": "YOUR FRONT END RETURN URL",
   "cancel_url": "YOUR FRONT END CANCEL URL"
 }
@@ -112,7 +111,6 @@ request body:
 
 ```javascript
 {
-  "user_id": 4,
   "token": "TOKEN FROM PAYPAL",
   "payer_id": "PAYER ID FROM PAYPAL",
   "new_default": true
