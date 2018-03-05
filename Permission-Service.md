@@ -8,7 +8,7 @@
 [additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
-SHORT SUMMARY  
+The Permission Service lets you view existing permissions and create your own permissions.
 
 <blockquote>
 
@@ -32,7 +32,7 @@ SHORT SUMMARY
 
 ### <a name="permission_breakdown"></a>Permission Breakdown
 
-MORE DETAILED DESCRIPTION
+The Permission Service will allow to create your own permissions.  While the services in KnetikCloud will not recognize your custom permissions, your application may want to set and check custom permissions for your front-end logic to verify.
 
 The permission model and endpoints for permission retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Auth_Permissions).
 
@@ -50,7 +50,9 @@ request body:
 
 ```javascript
 {
-  EXAMPLE REQUEST
+	"name": "Custom",
+	"permission": "REDWIDGET_USER",
+	"description": "Allows for read access to certain pages."
 }
 ```
 
@@ -58,7 +60,13 @@ response:
 
 ```javascript
 {
-    EXAMPLE RESPONSE
+	"permission": "REDWIDGET_USER",
+	"name": "Custom",
+	"parent": null,
+	"locked": false,
+	"description": "Allows for read access to certain pages.",
+	"created_date": 1520230218,
+	"updated_date": 1520230218
 }
 ```
 
