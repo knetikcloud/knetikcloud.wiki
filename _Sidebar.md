@@ -69,7 +69,7 @@
 <ul>
 <li>Topics</li>
 </ul>
-<li>Notifications</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service">Notifications</a></li>
 <li>Objects</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
