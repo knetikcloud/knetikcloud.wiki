@@ -93,7 +93,7 @@ Admins can directly alter the contents of user wallets if given "WALLETS_ADMIN" 
 
 [API Documentation](Payments_Wallets/updateWalletBalance)
 
-`POST [YOUR_URL]/users/3/wallets/USD/balance`
+`PUT [YOUR_URL]/users/3/wallets/USD/balance`
 
 request body:
 
