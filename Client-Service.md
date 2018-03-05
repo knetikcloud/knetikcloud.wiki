@@ -32,7 +32,7 @@ The Client Service lets you create clients used to connect to KnetikCloud, and d
 
 ### <a name="client_breakdown"></a>Client Breakdown
 
-MORE DETAILED DESCRIPTION
+When using KnetikCloud, one must specify a client when getting their [OAuth token](https://github.com/knetikcloud/knetikcloud/wiki/Authorization).  You may use the default **knetik** client; however, you will have no control over the token expiration time or the grant types.  It is highly recommended you create your own client.
 
 The client model and endpoints for client retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Auth_Clients).
 
