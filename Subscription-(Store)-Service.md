@@ -27,6 +27,7 @@ The Subscription Service allows you to charge a user on a set schedule.
   * [Subscription Breakdown](#subscription_breakdown)
   * [Plan Breakdown](#plan_breakdown)
   * [Subscription Design](#subscription_design)
+  * [Flow Diagram](#flow_diagram)
 * [Basic Examples](#basic_examples)
   * [Creating a subscription](#creating_a_subscription)
   * [Retrieving user subscriptions](#retrieving_user_subscriptions)
@@ -73,6 +74,12 @@ The way a subscription works can be customized using the plan fields described a
 * Set up a low initial fee and/or a longer first billing cycle to give an "introductory rate". Such a fee could even be free for a trial period, but beware of users cancelling the subscription before the bill date and then re-subscribing for a fresh free trial. Flag the subscription "availability" as "new subscribers" to prevent anyone from buying the sub a second time. This will include blocking all resubscriptions, so a second subscription item at the regular price will be needed.
 * Set up a larger initial fee to cover setup costs (be aware if the user later re-subscribes and the setup is not needed).
 * Use Max Cycles and Migrate to Plan to get a similar "introductory rate" setup that involves multiple billings at a lower price, followed by moving to the regular price plan.
+
+### <a name="flow_diagram"></a>Flow Diagram
+
+This diagram shows the typical rebill flow for a subscription, barring user intervention.
+
+![Flow Diagram](https://raw.githubusercontent.com/knetikcloud/knetikcloud/master/images/subscriptions/subscription-flow.png)
 
 
 ## <a name="basic_examples"></a>Basic Examples
