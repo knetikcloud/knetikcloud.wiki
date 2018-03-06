@@ -318,7 +318,7 @@ With the permission USERS_SUBSCRIPTIONS_ADMIN, admins can choose a new recurring
 
 [API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Users_Subscriptions/setUserSubscriptionPrice)
 
-`POST [YOUR_URL]/users/3/subscriptions/1/price-override`
+`PUT [YOUR_URL]/users/3/subscriptions/1/price-override`
 
 request body:
 
