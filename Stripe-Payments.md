@@ -79,6 +79,7 @@ request body:
 
 response body:
 
+```javascript
 {
   "created_date": 1520015617,
   "default": true,
@@ -106,6 +107,7 @@ response body:
   "user_id": 3,
   "verified": true
 }
+```
 
 ## <a name="authorize"></a>Authorize
 
