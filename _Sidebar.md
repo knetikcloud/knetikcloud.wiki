@@ -126,7 +126,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/User-Service">Users</a></li>
 <ul>
 <li>Addresses</li>
-<li>Friendships</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Friendship-Service">Friendships</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Group-Service">Groups</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Inventory</li>
 <li>Relationships</li>
