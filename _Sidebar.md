@@ -103,7 +103,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Triggers">Triggers</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Variables">Variables</a></li>
 </ul>
-<li>Search</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Search-Service">Search</a></li>
 <li>Social</li>
 <ul>
 <li>Facebook</li>
