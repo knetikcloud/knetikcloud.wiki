@@ -25,10 +25,10 @@
 <li>AWS S3</li>
 <li>Authentication</li>
 <ul>
-<li>Clients</li>
-<li>Permissions</li>
-<li>Roles</li>
-<li>Tokens</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Client-Service">Clients</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Permission-Service">Permissions</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Role-Service">Roles</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Token-Service">Tokens</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service">Campaigns</a></li>
 <ul>
