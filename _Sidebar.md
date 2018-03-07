@@ -75,7 +75,6 @@
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Apple-Payment-Service">Apple</a></li>
 <li>FattMerchant</li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Google-Payment-Service">Google</a></li>
 <li>Optimal</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/PayPal-Classic-Payments">PayPal Classic</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Stripe-Payments">Stripe</a></li>
