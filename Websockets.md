@@ -4,9 +4,9 @@ Websockets in KnetikCloud let you connect and subscribe a user to a general noti
 
 ### If using in a browser:
 
- * Download sockjs.js or sockjs.min.js
- * Download stomp.js or stomp.min.js
- * Include both in your web page.
+ * Download [sockjs.js](https://github.com/sockjs/sockjs-client/blob/master/dist/sockjs.js) or [sockjs.min.js](https://github.com/sockjs/sockjs-client/blob/master/dist/sockjs.min.js)
+ * Download [stomp.js](https://raw.githubusercontent.com/stomp-js/stomp-websocket/master/lib/stomp.js) or [stomp.min.js](https://raw.githubusercontent.com/stomp-js/stomp-websocket/master/lib/stomp.min.js)
+ * Include both sockjs and stomp in your web page.
 
 ### If using NodeJS:
 
@@ -27,15 +27,15 @@ var sockjs = require('sockjs');
 
 STOMP JavaScript clients will connect and subscribe to a STOMP server using SockJS and a given HTTPS URL.
 
-To create a STOMP client JavaScript object, you need to call Stomp over a SockJS socket. Furthermore, you need to include an Oauth access token with your connection call. An browser example is given below:
+To create a STOMP client JavaScript object, you need to call Stomp over a SockJS socket. Furthermore, you need to include an OAuth [access token](https://github.com/knetikcloud/knetikcloud/wiki/Authentication) with your connection call. An browser example is given below:
 
 ```javascript
  function connect() {
-    var socket = new SockJS('/websockets/register?access_token=' + YOUR_OAUTH_ACCESS_TOKEN);
+    var socket = new SockJS('[YOUR_KC_URL]/websockets/register?access_token=' + YOUR_OAUTH_ACCESS_TOKEN);
     stompClient = Stomp.over(socket);
     stompClient.connect({}, function (connection) {
         console.log('Connected: ' + connection);
-        stompClient.subscribe('/user/queue/YOUR_SUBDOMAIN/notifications', function (message) {
+        stompClient.subscribe('[YOUR_KC_URL]/user/queue/[YOUR_SUBDOMAIN]/notifications', function (message) {
         	console.log(message.body);
         });
     });
@@ -55,4 +55,4 @@ And...that's it! Should you wish to properly disconnect, you can use the followi
 }
 ```
 
-As for sending messages on your connection, that is not allowed and they will be rejected. You will need to need to use the Messaging Service endpoints to send websocket messages to other users.
+As for sending messages on your connection, that is not allowed and they will be ignored. You will need to use the [Messaging Service](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service) endpoints to send websocket messages to other users.
