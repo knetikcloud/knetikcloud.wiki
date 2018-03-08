@@ -10,6 +10,6 @@ Activities are things that users can do together, most often Games. Admins defin
 * [Host Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow)
   * Example setup for games played on an untrusted host players machine or Peer-to-Peer.
 * [Dedicated Server Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow)
-  * Example setup for games played on an untrusted, dedicated 3rd party server (clan server, etc). Include joining while game already in play.
+  * Example setup for games played on an untrusted, dedicated 3rd party server (clan server, etc). Includes joining while game already in play example.
 * [Play by Email Flow](https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow)
   * Example setup for games played on a trusted server, but players only connect to take their own turn in their own time.
