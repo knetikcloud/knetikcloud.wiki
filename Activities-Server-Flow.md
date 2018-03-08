@@ -1,7 +1,7 @@
 An approach to creating and running an [Activity Occurrence](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service). This flow relies on a dedicated and trusted game server(s) making calls with ACTIVITIES_ADMIN permission once the game starts. Regular users can make the calls leading up to that point. As the actual game is run on a trusted server, the actual play of the game can be secured and the results trusted.
 
 ## Table of Contents 
-* [Overview](#oveview)
+* [Overview](#overview)
   * [General Flow](#general_flow)
   * [Setup and Settings](#setup_and_settings)
   * [Flow Diagram](#flow_diagram)
