@@ -1,14 +1,20 @@
 Websockets in KnetikCloud let you connect and subscribe a user to a general notification queue for that user. They will receive both direct messages and any bulk messages, which are dependent on which groups they're in, friendships they have, etc.
 
-## Setup
+## Table of Contents 
+* [Setup](#setup)
+  * [Using a Browser](#using_a_browser)
+  * [Using Node.js](#using_node_js)
+* [Connecting/Subscribing](#connecting_subscribing)
 
-### If using in a browser:
+## <a name="setup"></a>Setup
+
+### <a name="using_a_browser"></a>If using in a browser:
 
  * Download [sockjs.js](https://github.com/sockjs/sockjs-client/blob/master/dist/sockjs.js) or [sockjs.min.js](https://github.com/sockjs/sockjs-client/blob/master/dist/sockjs.min.js)
  * Download [stomp.js](https://raw.githubusercontent.com/stomp-js/stomp-websocket/master/lib/stomp.js) or [stomp.min.js](https://raw.githubusercontent.com/stomp-js/stomp-websocket/master/lib/stomp.min.js)
  * Include both sockjs and stomp in your web page.
 
-### If using NodeJS:
+### <a name="using_node_js"></a>If using NodeJS:
 
  * Add npm modules @stomp/stompjs, sockjs and websocket to your project.
 
@@ -23,7 +29,7 @@ var Stomp = require('@stomp/stompjs');
 var sockjs = require('sockjs');
 `
 
-## Connecting/Subscribing
+## <a name="connecting_subscribing"></a>Connecting/Subscribing
 
 STOMP JavaScript clients will connect and subscribe to a STOMP server using SockJS and a given HTTPS URL.
 
