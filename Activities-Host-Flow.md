@@ -1,7 +1,7 @@
 An approach to creating and running an [Activity Occurrence](https://github.com/knetikcloud/knetikcloud/wiki/Activities-Occurrence-Service). This flow relies on a host player making calls with their normal user permissions throughout the life of the occurrence. This includes the player posting final game results in the end.
 
 ## Table of Contents 
-* [Overview](#oveview)
+* [Overview](#overview)
   * [General Flow](#general_flow)
   * [Setup and Settings](#setup_and_settings)
   * [Flow Diagram](#flow_diagram)
