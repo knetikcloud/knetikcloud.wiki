@@ -31,6 +31,10 @@ var Stomp = require('@stomp/stompjs');
 var sockjs = require('sockjs');
 `
 
+You are welcome to use the built-in websocket tester if you believe you've set things up properly, are sending messages, and are still not receiving them.  Supply a user access token to connect, and then any messages sent will pop up on the page.
+
+[YOUR_KNETIKCLOUD_URL/socket.html
+
 ## <a name="connecting_subscribing"></a>Connecting/Subscribing
 
 STOMP JavaScript clients will connect and subscribe to a STOMP server using SockJS and a given HTTPS URL.
