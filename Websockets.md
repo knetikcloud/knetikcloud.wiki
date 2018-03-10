@@ -5,6 +5,8 @@ Websockets in KnetikCloud let you connect and subscribe a user to a general noti
   * [Using a Browser](#using_a_browser)
   * [Using Node.js](#using_node_js)
 * [Connecting/Subscribing](#connecting_subscribing)
+* [Receiving](#receiving)
+* [Disconnecting](#disconnecting)
 
 ## <a name="setup"></a>Setup
 
@@ -50,7 +52,17 @@ To create a STOMP client JavaScript object, you need to call Stomp over a SockJS
 
 Note that you are connecting to the "/websockets/register" path of your KnetikCloud domain, and are supplying a user's access token as a query parameter. You are then subscribing to the "/user/queue/YOUR_SUBDOMAIN/notifications" path for that user, and will receive messages meant for that user. Note that it must be your subdomain, or you will not be allowed to subscribe.
 
-And...that's it! Should you wish to properly disconnect, you can use the following function.
+## <a name="disconnecting"></a>Receiving
+
+Once connected and subscribed, messages will come in the following format:
+
+```javascript
+insert here
+```
+
+## <a name="disconnecting"></a>Disconnecting
+
+Should you wish to properly disconnect, you can use the following function.
 
 ```javascript
  function disconnect() {
@@ -60,5 +72,7 @@ And...that's it! Should you wish to properly disconnect, you can use the followi
     console.log("Disconnected");
 }
 ```
+
+Note that any sort of browser refresh will auto disconnect you based on the ping being severed.
 
 As for sending messages on your connection, that is not allowed and they will be ignored. You will need to use the [Messaging Service](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service) endpoints to send websocket messages to other users.
