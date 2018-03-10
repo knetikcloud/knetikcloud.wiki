@@ -77,7 +77,7 @@ then you will receive:
 {"test":"true","_type":"your_optional_identifier"}
 ```
 
-It's up to you to choose a message_type, and then listen for certain keys/values that you have chosen based on that message type.
+It's up to you to choose a message_type, and then listen for certain keys/values that you have chosen based on that message type.  Note that services like chat, user, group can send websocket messages as well, listen for their message_type and react accordingly.
 
 ## <a name="disconnecting"></a>Disconnecting
 
