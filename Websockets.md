@@ -57,8 +57,27 @@ Note that you are connecting to the "/websockets/register" path of your KnetikCl
 Once connected and subscribed, messages will come in the following format:
 
 ```javascript
-insert here
+{"_type":[MESSAGE_TYPE]}
 ```
+Where's the message though?  Well, it's up to you to decide the rest of the keys and values for your websocket messages.  If, in [messaging](https://github.com/knetikcloud/knetikcloud/wiki/Message-Service), you send to the /websocket-message endpoint a request body of:
+
+```javascript
+{
+  "content": {"test": "true"},
+  "message_type": "your_optional_identifier",
+  "recipients": [
+    1
+  ]
+}
+```
+
+then you will receive:
+
+```javascript
+{"test":"true","_type":"your_optional_identifier"}
+```
+
+It's up to you to choose a message_type, and then listen for certain keys/values that you have chosen based on that message type.
 
 ## <a name="disconnecting"></a>Disconnecting
 
