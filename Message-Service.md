@@ -8,7 +8,7 @@
 [additional_properties]: https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties
 [templates]: https://github.com/knetikcloud/knetikcloud/wiki/Templates
 
-The Message Service allows you to send messages to users or topics. 
+The Message Service allows you to send messages to individual users or topics that users are subscribed to. 
 
 <blockquote>
 
@@ -26,7 +26,10 @@ The Message Service allows you to send messages to users or topics.
 * [General Walkthrough](#general_walkthrough)
   * [Messaging Breakdown](#messaging_breakdown)
 * [Basic Examples](#basic_examples)
-  * [Sending a Message](#sending_a_message)
+  * [Sending a Raw Email](#sending_a_raw_email)
+  * [Sending a Raw Push Notification](#sending_a_raw_push_notification)
+  * [Sending a Raw SMS](#sending_a_raw_sms)
+  * [Sending a Raw Websocket Message](#sending_a_raw_websocket_message)
 
 ## <a name="general_walkthrough"></a>General Walkthrough
 
@@ -38,7 +41,7 @@ The message model and endpoints for message retrieval and management are describ
 
 ## <a name="basic_examples"></a>Basic Examples
 
-### <a name="sending_a_message"></a>Sending a Message
+### <a name="sending_a_raw_websocket_message"></a>Sending a Raw Websocket Message
 
 [API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Messaging/sendMessage)
 
