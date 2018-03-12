@@ -35,6 +35,7 @@ The Group Service allows you to define a collection of users for sorting purpose
 
 The Group Service is perfect if you want to place your users in different teams, organizations, etc.  Coupled with the [Chat Service](https://github.com/knetikcloud/knetikcloud/wiki/Chat-Service) and [Messaging Service](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service), you can target specific groups for different notification methods.
 
+
 The group model and endpoints for group retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Users_Groups).
 
 You can also perform group management in the [Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) under Users > Groups.
@@ -74,6 +75,8 @@ response:
     "additional_properties": {}
 }
 ```
+
+Note that we created a group with status **open**.  If the status was created or updated to status **closed**, group moderators will not have the ability to edit the group, only administrators with the GROUP_ADMIN permission.
 
 ### <a name="adding_members_to_a_group"></a>Adding Members to a Group
 
@@ -120,5 +123,7 @@ response:
     "implicit": false
 }
 ```
+
+Note that we created a member with status **moderator**.  This allows this person to edit the group, which includes the ability to add/remove members.  If you do not want a group member to have this ability, give them a status of **member**.
 
 Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Users_Groups).
