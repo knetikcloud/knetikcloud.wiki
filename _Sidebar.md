@@ -67,8 +67,8 @@
 </ul>
 <li>Messaging</li>
 <ul>
-<li>Topics</li>
-<li>Websockets</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Topic-Service">Topics</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Websockets">Websockets</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service">Notifications</a></li>
 <li>Objects</li>
