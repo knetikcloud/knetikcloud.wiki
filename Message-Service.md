@@ -39,7 +39,7 @@ The Message Service allows you to send messages to users in a variety of formats
 
 * **Email**: Emails.  Supported types are **mandrill** and **smtp**.  These can be configured in the [Config Service][config_service] under "messaging.email.strategy".
 * **SMS**: Text message to phones.  Supported types are **twilio** and **sns**.  These can be configured in the [Config Service][config_service] under "messaging.sms.strategy".
-* **Push**: Push notification to phones.  Supported types are **sns**.  These can be configured in the [Config Service][config_service] under "messaging.push.strategy".
+* **Push**: Push notification to [devices](https://github.com/knetikcloud/knetikcloud/wiki/Device-Service) set up with an endpoint ARN.  Supported types are **sns**.  These can be configured in the [Config Service][config_service] under "messaging.push.strategy".
 * **Websockets**: Websocket messages.  Please check the [websocket guide](https://github.com/knetikcloud/knetikcloud/wiki/Websockets) for setup.
 
 The message model and endpoints for message retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Messaging).
