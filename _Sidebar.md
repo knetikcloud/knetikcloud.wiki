@@ -47,6 +47,10 @@
 <li>Currencies</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
 <li>Dispositions</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Entitlement</a></li>
+<ul>
+<li>Objects</li>
+</ul>
 <li>Fulfillment</li>
 <li>Gamification</li>
 <ul>
@@ -71,7 +75,6 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Websockets">Websockets</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service">Notifications</a></li>
-<li>Objects</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Apple-Payment-Service">Apple</a></li>
@@ -128,7 +131,7 @@
 <li>Addresses</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Friendship-Service">Friendships</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Group-Service">Groups</a></li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Inventory</li>
+<li>Inventory</li>
 <li>Relationships</li>
 <li>Subscriptions</li>
 </ul>
