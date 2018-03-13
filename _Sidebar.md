@@ -122,7 +122,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Subscription-(Store)-Service">Subscriptions</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Vendor-Service">Vendors</a></li>
 </ul>
-<li>Templates</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Templates">Templates</a></li>
 <ul>
 <li>Properties</li>
 </ul>
