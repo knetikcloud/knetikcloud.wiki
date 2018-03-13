@@ -46,6 +46,8 @@ The actual play of a game is then handled differently depending on the design of
 
 At the end of the game results are reported. This creates a [Leaderboard](https://github.com/knetikcloud/knetikcloud/wiki/Leaderboard-Service) for the occurrence, sets the occurrence status to FINISHED, and gives out rewards if configured.
 
+If the activity specifies one or more "entitlement" options, the occurrence must select one of those (unless overridden by admin privilege or Campaign/Challenge) as the requirement for entry. The host player and all users must have that item in their [Inventory](https://github.com/knetikcloud/knetikcloud/wiki/Inventory-Service) to play. If the item has a zero price sku, it may be added automatically on entry into the occurrence. Otherwise ownership of the item will be checked upon joining the occurrence, and consumed (if the item is Consumable) at launch.
+
 ## <a name="basic_examples"></a>Basic Examples
 
 We will be creating an occurrence as the user "redwidgetuser1", then joining it as "redwidgetuser2", accepting the settings, and launching the game. An authenticated game server will then begin the game and later report the results. This covers a basic flow for a common approach.
