@@ -19,7 +19,7 @@ Wallets hold currency for users to spend.
 
 **Supported Features:** None
 
-**Prerequisites:** [Currencies](https://github.com/knetikcloud/knetikcloud/wiki/Currencies-Service)
+**Prerequisites:** [Currencies](https://github.com/knetikcloud/knetikcloud/wiki/Currency-Service)
 
 </blockquote>
 
