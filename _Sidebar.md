@@ -33,7 +33,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service">Campaigns</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service">Challenges</a></li>
-<li>Rewards</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rewards-Service">Rewards</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Category-Service">Categories</a></li>
 <li>Chat</li>
