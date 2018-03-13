@@ -135,12 +135,8 @@
 <li>Relationships</li>
 <li>Subscriptions</li>
 </ul>
-<li>Utility</li>
-<ul>
 <li>Batch</li>
-<li>Health</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Maintenance-Service">Maintenance</a></li>
-</ul>
 </ul>
 </details>
 <details>
