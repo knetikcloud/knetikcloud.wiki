@@ -30,6 +30,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Role-Service">Roles</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Token-Service">Tokens</a></li>
 </ul>
+<li>Batch</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service">Campaigns</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service">Challenges</a></li>
@@ -63,6 +64,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service">Invoices</a></li>
 <li>Locations</li>
 <li>Logs</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Maintenance-Service">Maintenance</a></li>
 <li>Media</li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Artist-Service">Artists</a></li>
@@ -135,8 +137,6 @@
 <li>Relationships</li>
 <li>Subscriptions</li>
 </ul>
-<li>Batch</li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Maintenance-Service">Maintenance</a></li>
 </ul>
 </details>
 <details>
