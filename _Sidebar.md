@@ -23,7 +23,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow">Play by Email Flow</a></li>
 </ul>
 <li>AWS S3</li>
-<li>Authentication</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Authentication">Authentication</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Client-Service">Clients</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Permission-Service">Permissions</a></li>
