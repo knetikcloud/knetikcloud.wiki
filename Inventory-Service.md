@@ -28,7 +28,7 @@ A user's inventory holds the [Store Items](https://github.com/knetikcloud/knetik
   * [Inventory Breakdown](#inventory_breakdown)
   * [Inventory Behaviors](#inventory_behaviors)
 * [Basic Examples](#basic_examples)
-  * [Awarding an inventory](#awarding_an_inventory)
+  * [Awarding inventory](#awarding_inventory)
   * [Removing inventory](#removing_inventory)
   * [Listing inventory](#listing_inventory)
   * [Using inventory](#using_inventory)
@@ -54,7 +54,7 @@ The following behaviors are directly relevant to user inventory.
 
 ## <a name="basic_examples"></a>Basic Examples
 
-### <a name="awarding_an_inventory"></a>Awarding an Inventory
+### <a name="awarding_inventory"></a>Awarding Inventory
 
 In addition to gaining inventory through purchase, activity rewards or [Rules](https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine) items can be added directly to inventories using INVENTORY_ADMIN permission. The item is added to a zero price [Invoice](https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service) and runs through fulfillment, returning the invoice details from this endpoint. Ensure that Fulfillable behavior is present and set to "inventory". The item's appearance in the inventory may be slightly delayed due to asynchronous fulfillment. The version demonstrated here adds a store item by SKU, but /users/3/entitlements can be used to add an entitlement item by id to the user with id 3 instead.
 
