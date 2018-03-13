@@ -44,6 +44,12 @@ PASSWORD GRANT TOKENS ARE SHORT LIVED: When using public clients (password grant
 
 </blockquote>
 
+## Getting token details
+
+You can get the details of the current token, and ensure it is still valid, by calling the "me" endpoint.
+
+`GET /me`
+
 # Social Authentication
 
 You can allow users to log into your site using their Facebook or Google+ accounts. We can either generate a new basic account with some information pulled from the other site, or you can link them to an existing user account and provide a new way for them to log in.
