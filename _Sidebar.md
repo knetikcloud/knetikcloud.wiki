@@ -139,7 +139,7 @@
 <ul>
 <li>Batch</li>
 <li>Health</li>
-<li>Maintenance</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Maintenance-Service">Maintenance</a></li>
 <li>Security</li>
 </ul>
 </ul>
