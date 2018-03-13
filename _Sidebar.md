@@ -44,7 +44,7 @@
 <li>Comments</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Poll-Service">Polls</a></li>
 </ul>
-<li>Currencies</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Currencies-Service">Currencies</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
 <li>Dispositions</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Entitlement</a></li>
