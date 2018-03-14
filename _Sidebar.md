@@ -71,7 +71,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Moderation-Service">Moderation</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Video-Service">Videos</a></li>
 </ul>
-<li>Messaging</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Message-Service">Messaging</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Topic-Service">Topics</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Websockets">Websockets</a></li>
