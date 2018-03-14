@@ -73,10 +73,11 @@
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Message-Service">Messaging</a></li>
 <ul>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Templates-Service">Message Templates</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service">Notifications</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Topic-Service">Topics</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Websockets">Websockets</a></li>
 </ul>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service">Notifications</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Apple-Payment-Service">Apple</a></li>
