@@ -33,6 +33,7 @@ The Message Service allows you to send messages to individual users or topics th
   * [Push - SNS](#push_sns)
   * [Websocket](#websocket)
 * [Basic Examples](#basic_examples)
+  * [Sending a Message](#sending_a_message)
   * [Sending a Raw Email](#sending_a_raw_email)
   * [Sending a Raw Push Notification](#sending_a_raw_push_notification)
   * [Sending a Raw SMS](#sending_a_raw_sms)
@@ -115,6 +116,40 @@ Messages can also be delivered via websocket and requires no specific setup. See
 
 
 ## <a name="basic_examples"></a>Basic Examples
+
+
+### <a name="sending_a_message"></a>Sending a Message
+
+The standard way to send a message allows you to specify a target and multiple formats for different delivery channels. Only those channels that you send content will receive the message, provided they are also configured as mentioned above. The "recipient_type" can be either "user" for a single user or "topic" for multiple users. The "recipient" is then either a user's id or a topic's id. The pattern for a group's topic id is "group-UNIQUE_NAME".
+
+[API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Messaging/sendMessage)
+
+`POST [YOUR_URL]/messaging/message`
+
+request body:
+
+```javascript
+{
+  "content": {
+    "email": "Raw email body",
+    "push": "Raw push notification text",
+    "sms": "Raw sms text message",
+    "templated_email": {
+      "external_template_id": "mandrill-template-id",
+      "template_data": {
+        "custom_keys": "custom data"
+      }
+    },
+    "websocket": {
+        "custom_keys": "custom data"
+    }
+  },
+  "recipient": "3",
+  "recipient_type": "user",
+  "subject": "Raw email subject line",
+  "type": "type hint for websocket"
+}
+```
 
 ### <a name="sending_a_raw_email"></a>Sending a Raw Email
 
