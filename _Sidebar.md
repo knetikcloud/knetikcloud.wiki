@@ -21,7 +21,6 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Host-Flow">Host Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow">Dedicated Server Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow">Play by Email Flow</a></li>
-<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Metrics-Service">Metrics</a></li>
 </ul>
 <li>AWS S3</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Authentication">Authentication</a></li>
@@ -59,6 +58,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Achievements</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Leaderboard-Service">Leaderboards</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Leveling-Service">Leveling</a></li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Metrics-Service">Metrics</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Trivia-Service">Trivia</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service">Invoices</a></li>
