@@ -19,7 +19,7 @@ Notifications allow the system to send out automated or triggered messages to in
 
 **Supported Features:** None
 
-**Prerequisites:** [Messaging](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service), [Message Templates](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Templates-Service)
+**Prerequisites:** [Messaging](https://github.com/knetikcloud/knetikcloud/wiki/Message-Service), [Message Templates](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Templates-Service)
 
 </blockquote>
 
@@ -37,7 +37,7 @@ Notifications allow the system to send out automated or triggered messages to in
 
 ### <a name="notifications_breakdown"></a>Notifications Breakdown
 
-Admins can create and manage "notification types" which define messages that the system may send. Each references one or more [Message Template](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Templates-Service) for the different message delivery mechanisms, such as email or SMS. The notification object as a whole is also delivered via [Websocket](https://github.com/knetikcloud/knetikcloud/wiki/Websockets). See the [Messaging](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Service) for details on how to set up and enable different delivery channels.
+Admins can create and manage "notification types" which define messages that the system may send. Each references one or more [Message Template](https://github.com/knetikcloud/knetikcloud/wiki/Messaging-Templates-Service) for the different message delivery mechanisms, such as email or SMS. The notification object as a whole is also delivered via [Websocket](https://github.com/knetikcloud/knetikcloud/wiki/Websockets). See the [Messaging](https://github.com/knetikcloud/knetikcloud/wiki/Message-Service) for details on how to set up and enable different delivery channels.
 
 The notifications model and endpoints for notifications retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Notifications).
 
