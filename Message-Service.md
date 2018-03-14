@@ -16,7 +16,7 @@ The Message Service allows you to send messages to individual users or topics th
 
 **Service Endpoints/Models:** [Swagger API][swagger_api]
 
-**Supported Features:** [Templates][templates]
+**Supported Features:** None
 
 **Prerequisites:** None
 
