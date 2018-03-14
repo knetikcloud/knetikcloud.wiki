@@ -28,6 +28,10 @@ The Message Service allows you to send messages to individual users or topics th
 * [Setup](#setup)
   * [Email - Mailchimp](#email_mailchimp)
   * [Email - SMTP](#email_smtp)
+  * [SMS - SNS](#sms_sns)
+  * [SMS - Twilio](#sms_twilio)
+  * [Push - SNS](#push_sns)
+  * [Websocket](#websocket)
 * [Basic Examples](#basic_examples)
   * [Sending a Raw Email](#sending_a_raw_email)
   * [Sending a Raw Push Notification](#sending_a_raw_push_notification)
@@ -54,21 +58,60 @@ The message model and endpoints for message retrieval and management are describ
 
 To use Mailchimp to send email, first visit their [site](https://mailchimp.com/). They provide email services that KnetikCloud will synchronize with. You will also want to add their "Mandrill" service. Once set up with Mailchimp, go to the "Account" section in the drop down in the top right. Then select the "Extras" tab and choose "API keys". Create a key and fill in the following [Settings](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service):
 * messaging.MailChimp.api_key - An API Key from Mailchimp to allow KnetikCloud access to manage lists and send email.
-* messaging.strategies.mandrill.api_key - An api key from Mandrill to asllow KnetikCloud to send email.
-* messaging.MailChimp.user_id - The id of a KnetikCloud user that has been set up with a profile that contains all address information that Mailchimp will later require. "address", "city", "country_code", "state", "postal_code", "mobile_number", "email", "display_name" and "language_code"
+* messaging.strategies.mandrill.api_key - An api key from Mandrill to allow KnetikCloud to send email.
+* messaging.MailChimp.user_id - The id of a KnetikCloud user that has been set up with a profile that contains all address information that Mailchimp will later require as the sender's information. "address", "city", "country_code", "state", "postal_code", "mobile_number", "email", "display_name" and "language_code"
 * messaging.topics.email.strategy - Set to "mailchimp" to indicate Mailchimp should be used for broadcast (topic) emails.
 * messaging.email.strategy - Set to "mandrill" to indicate Mandrill should be used for single user email.
 
 Once set up you can now send email via KnetikCloud services and Rules Engine. Mailchimp lists will be created and users added automatically. Care should be taken not to disturb these managed resources. If sending templated messages to individual users, the templates will be created in Mandrill and the template_id sent should match the slug of the template in Mandrill. Templated broadcast messages are covered via [Notifications](https://github.com/knetikcloud/knetikcloud/wiki/Notification-Service) only.
 
+
 ### <a name="email_smtp"></a>Email - SMTP
 
 SMTP is supported as a simple email option with some limited use, mainly for testing. It does not support templates (except through Notifications) and cannot be used for broadcasting to topics. To use SMTP to send email, find your SMTP information and fill in the following [Settings](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service):
 * email.host - The host address.
-* email.port - The smtp port.
+* email.port - The SMTP port.
 * email.user - The SMTP username.
 * email.password - The SMTP user's password.
 * email.ssl - Whether to use SSL.
+* email.out_address - The email address of the "sender".
+* messaging.email.strategy - Set to "smtp" to indicate SMTP should be used for single user email.
+
+
+### <a name="sms_sns"></a>SMS - SNS
+
+SNS (Amazon's Simple Notification Service) can be used to send broadcast SMS text messages to topics. It cannot be used to send single user text messages. Fill in the following [Settings](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service):
+* messaging.topics.sms.strategy - Set to "sns" to indicate SNS should be used for broadcast (topic) SMS.
+
+
+### <a name="sms_twilio"></a>SMS Twilio
+
+Twilio can be used to send single user text messages. First visit their [site](https://twilio.com/) and create an account. Once set up with Twilio, go to the "Settings" section on the left and in the "General" section get your API Credentials and fill in the following [Settings](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service):
+* messaging.strategies.twilio.sid - The account sid in Twilio.
+* messaging.strategies.twilio.auth_token - The auth token in Twilio.
+* messaging.email.strategy - Set to "twilio" to indicate Twilio should be used for single user sms.
+
+
+### <a name="push_sns"></a>Push - SNS
+
+SNS (Amazon's Simple Notification Service) can be used to send push notifications to mobile apps. Fill in the following [Settings](https://github.com/knetikcloud/knetikcloud/wiki/Config-Service):
+* messaging.topics.push.strategy - Set to "sns" to indicate SNS should be used for single user push notifications (SNS is always used for multi user push notifications).
+* messaging.push.ios.certificate_pem - The certificate pem for your iOS application.
+* messaging.push.ios.private_key_pem - The private key pem from your iOS application.
+* messaging.push.android.legacy_server_key - A legacy server key for your Android application.
+
+In order to connect an app on a users phone to their account, see the [Device Service](https://github.com/knetikcloud/knetikcloud/wiki/Device-Service) for how to add the device to the system and flag the owner. In particular, set the following on each device:
+* notification_platform - Either APNS for iOS devices or GCM for Android.
+* authorization - The authorization code the app on the actual device gets.
+
+Details on setting up GCM for android can be found [here](https://developers.google.com/cloud-messaging/android/client). Note that SNS does not support FCM.
+
+Details for setting up APNS for iOS can be found [here](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/HandlingRemoteNotifications.html#//apple_ref/doc/uid/TP40008194-CH6-SW1).
+
+
+### <a name="websocket"></a>Websocket
+
+Messages can also be delivered via websocket and requires no specific setup. See [Websockets](https://github.com/knetikcloud/knetikcloud/wiki/Websockets) for details.
 
 
 ## <a name="basic_examples"></a>Basic Examples
