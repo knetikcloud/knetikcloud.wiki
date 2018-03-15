@@ -37,7 +37,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rewards-Service">Rewards</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Category-Service">Categories</a></li>
-<li>Chat</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Chat-Service">Chat</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Config-Service">Configs</a></li>
 <li>Content</li>
 <ul>
