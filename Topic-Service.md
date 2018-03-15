@@ -32,9 +32,7 @@ The Topic Service allows a user to see what topics they are currently in, and en
 
 ### <a name="topic_breakdown"></a>Topic Breakdown
 
-When a user is part of certain services, such as groups, they will be registered to a topic for that group.  Messages then sent to this group will be directed to anyone registered to this topic.  The topic service is mainly internal, you can only view topics and enable/disable messaging for yourself.
-
-There is also a TOPICS_ADMIN permission, but that is used by other services internally.  You will not be able to replicate its functionality.
+When a user is part of certain services, such as groups, they will be registered to a topic for that group.  Messages then sent to this group will be directed to anyone registered to this topic.  The topic service allows users to view topics they are in and enable/disable messaging.
 
 The topic model and endpoints for topic retrieval and management are described in the [REST API documentation](https://sandbox.knetikcloud.com/api.html?ref=Messaging_Topics).
 
@@ -75,5 +73,3 @@ response:
     "number": 0
 }
 ```
-
-Please see our [CRUD guide](crud_guide) (create, read, update, delete) guide if you have further questions about general resource management with the [REST API](https://sandbox.knetikcloud.com/api.html?ref=Messaging_Topics).
