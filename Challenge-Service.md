@@ -203,10 +203,10 @@ response:
   "content": [
     {
       "challenge_id": 1,
-      "end_date": 1521081353,
+      "end_date": 1521061448,
       "id": 1,
       "reward_status": "pending",
-      "start_date": 1521080649
+      "start_date": 1521056921
     }
   ],
   "last": true,
