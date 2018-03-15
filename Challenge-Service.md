@@ -194,7 +194,7 @@ When the time for a repeating challenge is within the next two hours an event wi
 
 [API Documentation](https://sandbox.knetikcloud.com/api.html?ref=Campaigns_Challenges/getChallengeEvents)
 
-`GET [YOUR_URL]/challenges/events?filter_start_date=GOE,1521058553&filter_end_date=LT,1521058553`
+`GET [YOUR_URL]/challenges/events?filter_start_date=LOE,1521058553&filter_end_date=GT,1521058553`
 
 response:
 
