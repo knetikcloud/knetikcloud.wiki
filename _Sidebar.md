@@ -134,7 +134,7 @@
 <li>Addresses</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Friendship-Service">Friendships</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Group-Service">Groups</a></li>
-<li>Inventory</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Inventory-Service">Inventory</a></li>
 <li>Relationships</li>
 <li>Subscriptions</li>
 </ul>
