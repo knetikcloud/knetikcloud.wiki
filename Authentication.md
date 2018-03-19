@@ -62,9 +62,9 @@ The details of how to obtain access differ based on which social media site they
 
 Log into Facebook and create an app if you have not already. See their site and documentations for up-to-date details on how to do this: https://developers.facebook.com/docs/apps.
 
-Log into the your KnetikCloud admin and head to the "Security Management" -> "API Keys" section (or clieck here). Either create a new API Key or select the one you are already using in your site/app and edit it. To enable facebook, you just need to add "facebook" to the Add Social Auth section.
+Log into the your KnetikCloud admin and head to the "APIs" -> "Access Keys" section. Either create a new API Key or select the one you are already using in your site/app and edit it. To enable facebook, you just need to add "facebook" to the Add Social Auth section.
 
-Additionally, while you are in the admin, you can head to the "Platform Management" -> "Configurations" section (or click here) and check the setting of "social_login_auto_create". A value of "true" indicates that if a user logs in with an unrecognized facebook account that a new KnetikCloud account should be created for them automatically. Set this to "false" if you only want to log in users that have been previously registered and have linked their accounts directly (see below).
+Additionally, while you are in the admin, you can head to the "Settings" -> "Settings" section and check the setting of "social_login_auto_create". A value of "true" indicates that if a user logs in with an unrecognized facebook account that a new KnetikCloud account should be created for them automatically. Set this to "false" if you only want to log in users that have been previously registered and have linked their accounts directly (see "Linking Accounts" below).
 
 ## Get a User Logged in
 
@@ -76,7 +76,7 @@ Once you have obtained an access token for the user, you can use it to log the u
 
 ## Using the Token
 
-Once you have obtained a KnetikCloud token using the above instructions, you can treat it like any other OAuth Token. Add it to the header "Authorization" with the prefix "Bearer " to any call to make it on behalf of the user. If the user later logs and and returns, they can log in with their Facebook account again and if they use the same Facebook account, they will be logged into the same KnetikCloud account again.
+Once you have obtained a KnetikCloud token using the above instructions, you can treat it like any other OAuth Token. Add it to the header "Authorization" with the prefix "Bearer " to any call to make it on behalf of the user. If the user later logs out and returns, they can use their same Facebook account and will be logged into the same KnetikCloud account again.
 
 ## Linking Accounts
 
@@ -125,15 +125,15 @@ If successful, the user can log in using their Facebook account as described abo
 
 Log into the google API Console and create a project if you have not already. See their site and documentations for up-to-date details on how to do this: https://developers.google.com/identity/sign-in/web/devconsole-project.
 
-Log into the your KnetikCloud admin and head to the "Security Management" -> "API Keys" section (or clieck here). Either create a new API Key or select the one you are already using in your site/app and edit it. To enable google, you just need to add "google" to the Add Social Auth section.
+Log into the your KnetikCloud admin and head to the "APIs" -> "Access Keys" section. Either create a new API Key or select the one you are already using in your site/app and edit it. To enable google, you just need to add "google" to the Add Social Auth section.
 
-Additionally, while you are in the admin, you head to the "Platform Management" -> "Configurations" section (or click here) and set the following configs.
+Additionally, while you are in the admin, you head to the "Settings" -> "Settings" section and set the following configs.
 
  * social.google.client_id - From your Google OAuth client
  * social.google.secret_key - From your Google OAuth client
  * social.google.redirect_url - The redirect url registered with Google
 
-You can also check the setting of "social_login_auto_create". A value of "true" indicates that if a user logs in with an unrecognized google account that a new KnetikCloud account should be created for them automatically. Set this to "false" if you only want to log in users that have been previously registered and have linked their accounts directly (see below).
+You can also check the setting of "social_login_auto_create". A value of "true" indicates that if a user logs in with an unrecognized google account that a new KnetikCloud account should be created for them automatically. Set this to "false" if you only want to log in users that have been previously registered and have linked their accounts directly (see "Linking Accounts" below).
 
 ## Get a User Logged in
 
@@ -145,7 +145,7 @@ Once you have obtained an authorization token for the user, you can use it to lo
 
 ## Using the Token
 
-Once you have obtained a KnetikCloud token using the above instructions, you can treat it like any other OAuth Token. Add it to the header "Authorization" with the prefix "Bearer " to any call to make it on behalf of the user. If the user later logs and and returns, they can log in with their Google account again and if they use the same Google account, they will be logged into the same KnetikCloud account again.
+Once you have obtained a KnetikCloud token using the above instructions, you can treat it like any other OAuth Token. Add it to the header "Authorization" with the prefix "Bearer " to any call to make it on behalf of the user. If the user later logs out and returns, they can use their same Google account and will be logged into the same KnetikCloud account again.
 
 ## Linking Accounts
 
