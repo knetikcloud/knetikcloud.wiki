@@ -30,7 +30,6 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Role-Service">Roles</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Token-Service">Tokens</a></li>
 </ul>
-<li>Batch</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Campaign-Service">Campaigns</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Challenge-Service">Challenges</a></li>
@@ -42,17 +41,11 @@
 <li>Content</li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Article-Service">Articles</a></li>
-<li>Comments</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Poll-Service">Polls</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Currency-Service">Currencies</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Device-Service">Devices</a></li>
-<li>Dispositions</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Entitlement-Service">Entitlement</a></li>
-<ul>
-<li>Objects</li>
-</ul>
-<li>Fulfillment</li>
 <li>Gamification</li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Achievement-Service">Achievements</a></li>
@@ -62,8 +55,6 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Trivia-Service">Trivia</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Invoice-Service">Invoices</a></li>
-<li>Locations</li>
-<li>Logs</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Maintenance-Service">Maintenance</a></li>
 <li>Media</li>
 <ul>
@@ -81,22 +72,9 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Payment-Service">Payments</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Apple-Payment-Service">Apple</a></li>
-<li>FattMerchant</li>
-<li>Optimal</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/PayPal-Classic-Payments">PayPal Classic</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Stripe-Payments">Stripe</a></li>
-<li>Transactions</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Wallet-Service">Wallets</a></li>
-<li>Xsolla</li>
-</ul>
-<li>Reporting</li>
-<ul>
-<li>Challenges</li>
-<li>Orders</li>
-<li>Revenue</li>
-<li>Subscriptions</li>
-<li>Usage</li>
-<li>Users</li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine">Rule Engine</a></li>
 <ul>
@@ -110,11 +88,6 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Rule-Engine-Variables">Variables</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Search-Service">Search</a></li>
-<li>Social</li>
-<ul>
-<li>Facebook</li>
-<li>Google</li>
-</ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Store-Service">Store</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Bundle-Service">Bundles</a></li>
@@ -127,23 +100,13 @@
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Templates">Templates</a></li>
 <ul>
-<li>Properties</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Additional-Properties">Properties</a></li>
 </ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/User-Service">Users</a></li>
 <ul>
-<li>Addresses</li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Friendship-Service">Friendships</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Group-Service">Groups</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Inventory-Service">Inventory</a></li>
-<li>Relationships</li>
-<li>Subscriptions</li>
 </ul>
 </ul>
 </details>
-<details>
-<summary>Recipes</summary>
-<ul>
-<li>Creating a store</li>
-<li>Setting up a game</li>
-<li>Setting up payment plans</li>
-<ul>
