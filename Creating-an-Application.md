@@ -47,4 +47,4 @@ Once you've made some API requests, you can come back to this page to see past u
 
 ## Further Learning
 
-If you're following this guide as a new user and want to go through it step-by-step, head over to the [Using the Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) page for a brief description of ways to use KnetikCloud beyond the Admin UI.
+If you're following this guide as a new user and want to go through it step-by-step, head over to the [Using the Admin Panel](https://github.com/knetikcloud/knetikcloud/wiki/Using-the-admin-panel) page for a brief description of ways to use the KnetikCloud Admin UI.
