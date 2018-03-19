@@ -22,7 +22,7 @@
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-Dedicated-Server-Flow">Dedicated Server Flow</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Activities-PBE-Flow">Play by Email Flow</a></li>
 </ul>
-<li>AWS S3</li>
+<li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Amazon-S3">AWS S3</a></li>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Authentication">Authentication</a></li>
 <ul>
 <li><a href="https://github.com/knetikcloud/knetikcloud/wiki/Client-Service">Clients</a></li>
