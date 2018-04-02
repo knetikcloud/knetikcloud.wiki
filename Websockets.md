@@ -47,14 +47,14 @@ To create a STOMP client JavaScript object, you need to call Stomp over a SockJS
     stompClient = Stomp.over(socket);
     stompClient.connect({}, function (connection) {
         console.log('Connected: ' + connection);
-        stompClient.subscribe('[YOUR_KC_URL]/user/queue/[YOUR_SUBDOMAIN]/notifications', function (message) {
+        stompClient.subscribe('/user/queue/[YOUR_SUBDOMAIN]/notifications', function (message) {
         	console.log(message.body);
         });
     });
 }
 ```
 
-Note that you are connecting to the "/websockets/register" path of your KnetikCloud domain, and are supplying a user's access token as a query parameter. You are then subscribing to the "/user/queue/YOUR_SUBDOMAIN/notifications" path for that user, and will receive messages meant for that user. Note that it must be your subdomain, or you will not be allowed to subscribe.
+Note that you are connecting to the "/websockets/register" path of your KnetikCloud domain, and are supplying a user's access token as a query parameter. You are then subscribing to the "/user/queue/YOUR_SUBDOMAIN/notifications" path for that user, and will receive messages meant for that user.  You only need to supply the uri for the subscribe call, not the full domain as in the connect statement.
 
 ## <a name="disconnecting"></a>Receiving
 
