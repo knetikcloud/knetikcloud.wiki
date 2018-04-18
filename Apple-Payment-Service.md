@@ -52,7 +52,7 @@ request body:
 ```javascript
 {
   "receipt": "THE ENCRYPTED RECEIPT DATA FROM APPLE",
-  "transaction_id": "THE TRANSACTION ID FORM APPLE",
+  "transaction_id": "THE TRANSACTION ID FROM APPLE",
   "invoice_id": 5
 }
 ```
