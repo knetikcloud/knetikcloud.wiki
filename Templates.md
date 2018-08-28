@@ -183,7 +183,7 @@ Note the **id** value here, that is how we will assign templates to resources.
 
 Now, if we try to create a group with that template and ignore that additional property...
 
-`POST [YOUR_URL]/users/groups/template`
+`POST [YOUR_URL]/users/groups`
 
 request body:
 
